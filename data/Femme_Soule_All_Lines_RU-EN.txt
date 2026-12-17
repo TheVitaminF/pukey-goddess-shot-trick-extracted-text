@@ -1,0 +1,3244 @@
+﻿FEMME SOULE / ФАМ (ФАММ) СУЛЬ — ВСЕ РЕПЛИКИ
+================================================================================
+Игра: PUKEY GODDESS SHOT TRICK / Drunken Goddess Reflux (Alliance Arts, Unreal Engine 5.8, v1.0.0)
+Источник: 17 таблиц DA_LocalizeTextData_* из Content/Paks (IoStore), 1444 записи, 15 языков.
+Дата извлечения: 2026-12-17
+
+СОСТАВ ФАЙЛА
+- Реплики Фам: 718 (диалоги в баре, сюжет, бой, прошлое, концовки, меню/пауза/эпилог, демо).
+- Дополнительные тексты от лица Фам: 70 строк:
+  * правила Фам — 19 блоков (38 строк: название + описание);
+  * подписи достижений, написанные голосом Фам — 31;
+  * записка Фам Суль — 1.
+- Итого: 788 текстовых записей.
+
+ЧТО НЕ ВКЛЮЧЕНО В ОСНОВНУЮ ЧАСТЬ
+- Варианты ответа игрока (3 в Bar_Femme и 11 в Event) — это не реплики Фам.
+- Системный UI, кнопки, описания предметов/навыков/напитков, обучение, тексты других душ из бара,
+  названия концовок (кроме как в роли заголовков) и служебные строки.
+- Описания трёх ключей в достижениях (TROPHY_29–31) и неоднозначная подпись TROPHY_32.
+Всё это целиком, без фильтрации, есть в файле Femme_Soule_GameText_FULL_RU-EN.txt и в JSON.
+
+ПРИМЕЧАНИЯ
+- Текст — официальная русская локализация игры; рядом дан английский оригинал.
+- Ключи в квадратных скобках — внутренние ID строк игры (для сверки и поиска).
+- Переносы строк внутри реплик заменены пробелами. Орфография, пунктуация и цензура (например, █) сохранены.
+- В игре встречаются оба написания: «Фам», «Фамм», «Фамм Суль»; в файлах сохранены как в оригинале.
+
+
+ОГЛАВЛЕНИЕ
+--------------------------------------------------------------------------------
+1. Бар: личные реплики Фам — 33
+2. Барные разговоры — 200
+3. Сюжетные события — 189
+4. Бой: тосты, выбор рюмок, трюки и реакции — 235
+5. Прошлое Фам — 26
+6. Концовки: последние слова Фам — 11
+7. Меню, пауза, настройки и эпилог — 23
+8. Демо-версия — 1
+9. Дополнительно: правила Фам — 19 блоков
+10. Дополнительно: достижения голосом Фам — 31
+11. Дополнительно: записка Фам — 1
+
+================================================================================
+
+
+================================================================================
+1. БАР: ЛИЧНЫЕ РЕПЛИКИ ФАМ
+================================================================================
+[Таблица: DA_LocalizeTextData_Bar_Femme; записей: 33]
+Реплики Фам в баре, включая приглашения к следующему поединку и реплики перед боем.
+
+[BAR_F_START000_PHASE000_000]
+RU: ...Милый. Острый вышел раунд... В следующий раз тоже повеселимся вволю...
+EN: Darling, what a thrilling round that was. Let's have lots of fun next time too...
+
+[BAR_F_START000_PHASE000_010]
+RU: ...Проиграла-а... Но с тобой, милый, я, наверное, смогу ещё сколько угодно...
+EN: I lost... But with you, Darling, I could probably go again and again... as many times as you want?
+
+[BAR_F_START000_PHASE000_020]
+RU: ...Опять ты меня победил, милый... Изливать душу, кажется, входит в привычку...?
+EN: You beat me again, Darling. I could get hooked on letting it all out...
+
+[BAR_F_START000_PHASE000_030]
+RU: ...Пусть проиграю, пусть умру, пусть паду. ...Лишь бы быть с тобой, милый...
+EN: Losing, dying, falling from grace... None of it matters if I get to be with you, Darling.
+
+[BAR_F_START000_PHASE000_040]
+RU: ...Моё поражение... Но я ни за что не сдамся, пока ты не умрёшь...
+EN: I lost... But I swear, I won't let this end until you die...
+
+[BAR_F_START000_PHASE000_050]
+RU: ...Проиграла. Но ночь только начинается... ...Давай сделаем эту ночь незабываемой...
+EN: I lost. But the night's just getting started. Let's make it one hell of a night you'll never forget...
+
+[BAR_F_START000_PHASE000_060]
+RU: ...Что будет, если тебя вырвет от алкоголя...? ...Хи-хи. Просто снова поднимем рюмки, только и всего...
+EN: What happens when the liquor makes you puke? Hee hee. Another toast begins, that's all...
+
+[BAR_F_START000_PHASE000_070]
+RU: ...В следующий раз, милый, я точно тебя ублажу...
+EN: Next time, I promise, I'll satisfy you, Darling...
+
+[BAR_F_START000_PHASE000_080]
+RU: ...Милый, а тебе не хочется уже излить всё наружу? Станет легче... всё-ё, вместе с душой...
+EN: Darling, aren't you about ready to let it all out too? It'll be such a relief... everything, soul and all...
+
+[BAR_F_START000_PHASE000_090]
+RU: ...Хи-хи. Это только начало. Настоящее начнётся после того, как вырвет... ...Ведь пить будем, пока ты не умрёшь, милый...
+EN: Hee hee. Just the warm-up. It gets good after puking. We're drinking until you die, Darling...
+
+[BAR_F_START000_PHASE000_100]
+RU: ...Ещё... ещё... ещё-ё больше. Хочу чокаться с тобой, милый, до самой смерти...
+EN: More... more... mo-o-ore. I want to keep toasting with you till death, Darling...
+
+[BAR_F_START010_PHASE000_000]
+RU: Захочешь продолжения — просто позови меня, ладно?
+EN: When you want more, come talk to me.
+
+[BAR_F_START010_PHASE000_010]
+RU: Когда будешь готов, милый, скажи мне, хорошо?
+EN: Let me know when you're ready, Darling.
+
+[BAR_F_START010_PHASE000_020]
+RU: Я понима-аю. Ты ведь совсем не насытился, правда? Давай выпьем вместе ещё много-много.
+EN: Oh, I can tell. You're not satisfied at all, are you? Let's drink lots more together.
+
+[BAR_F_START010_PHASE000_030]
+RU: Милый. Милый. Милый. Скорее... я хочу тебя... твою душу.
+EN: Darling, Darling, Darling. Hurry, I want you... I want your soul.
+
+[BAR_F_START010_PHASE000_040]
+RU: Если трезвым жить не можешь, так напейся и умри! Только и всего
+EN: If you can't live sober, then just drink yourself to death!
+
+[BAR_F_START010_PHASE000_050]
+RU: Поскольку нам не нужно "жить", ад даже милосерднее, чем реальность. Так что, Дорогой, давай поскорее умрём. Умрём и падём в бездну.
+EN: Hell is kinder than reality. You don't even have to live. So hurry up and die too, Darling. Let's fall together.
+
+[BAR_F_START010_PHASE000_060]
+RU: Даже если ты не жив, само твоё существование уже что-то значит. Так что давай поднимем много тостов!
+EN: You don't have to live. Just existing earns a gold star. So let's toast again and again in Hell.
+
+[BAR_F_NEXTBATTLE_PHASE000_000]
+RU: Хи-хи. Ну что, продолжим с того места, где остановились?
+EN: Hee hee. So, shall we pick up where we left off?
+
+[BAR_F_NEXTBATTLE_PHASE000_010]
+RU: Ты ведь хочешь, чтобы от адского алкоголя тебе стало до смерти хорошо, правда?
+EN: Want Hell's liquor to make you feel good enough to die?
+
+[BAR_F_NEXTBATTLE_PHASE000_020]
+RU: Милый. Готов к тосту?
+EN: Ready to say cheers, Darling?
+
+[BAR_F_NEXTBATTLE_PHASE000_030]
+RU: Пьём.
+EN: Bottoms up.
+
+[BAR_F_NEXTBATTLE_PHASE000_040]
+RU: Пьём! Пьём! Пьё-ём!!
+EN: Drink! Drink! Driiink!
+
+[BAR_F_NEXTBATTLE_PHASE000_050]
+RU: Быть или не быть? Пить!
+EN: To be, or not to be? Oh, to drink, obviously.
+
+[BAR_F_NEXTBATTLE_PHASE000_060]
+RU: Хи-хи. Захотелось... со мной?
+EN: Hee hee. In the mood to do it with me?
+
+[BAR_F_NEXTBATTLE_PHASE000_070]
+RU: Любовь моя, я напою тебя адским алкоголем до самой смерти.
+EN: Darling, I'll get you drunk on Hell's liquor. Drunk enough to die.
+
+[BAR_F_NEXTBATTLE_PHASE000_080]
+RU: Давай сделаем это скорее. Скончаемся же в трепете и хмельной невесомости
+EN: Hurry, let's do it. Hearts racing, heads floating, I'll let you finish happy.
+
+[BAR_F_NEXTBATTLE_PHASE000_090]
+RU: В туалет сходил? Богу помолился? Морально готов блевать от адского алкоголя?
+EN: Been to the restroom? Said your prayers? All set to puke your guts out on Hell's liquor?
+
+[BAR_F_NEXTBATTLE_PHASE000_100]
+RU: Ключ здесь, у меня.
+EN: The key's over here.
+
+[BAR_F_NEXTBATTLE_PHASE000_110]
+RU: ...Ну что, готов...?
+EN: Are you ready?
+
+[BAR_F_NEXTBATTLE_PHASE000_120]
+RU: ...Поняла. Что ж, давай согрешим вдвоём...
+EN: Okay. Let's do lots of sinful things together...
+
+[BAR_F_NEXTBATTLE_PHASE000_130]
+RU: ...А ты заставляешь ждать... вредина...
+EN: Aww... Making me wait? You're so mean...
+
+[BAR_F_NEXTBATTLE_PHASE020_000]
+RU: ...Милый. Ключ от двери прямо здесь...
+EN: Darling... The key to the door is right here...
+
+
+================================================================================
+2. БАРНЫЕ РАЗГОВОРЫ
+================================================================================
+[Таблица: DA_LocalizeTextData_BarTalk; записей: 200]
+Непринуждённые разговоры Фам у стойки: тосты, шутки, признания, лёгкая грусть.
+
+[BAR_TALK_PHASE000_000_000]
+RU: Милый, ты видел кролика в Пандемониуме? Этот кролик...
+EN: Darling, have you ever seen a bunny in Pandemonium? That bunny...
+
+[BAR_TALK_PHASE000_000_010]
+RU: Что же это вообще такое?
+EN: What on earth is it, anyway?
+
+[BAR_TALK_PHASE000_010_000]
+RU: Я счастлива в эти минуты, когда могу поднять с тобой тост.
+EN: These moments, sharing a toast with you... they make me happy.
+
+[BAR_TALK_PHASE000_010_010]
+RU: Никому другому я такого не говорю. Я ведь не дешёвая демоница.
+EN: I don't say that to just anyone, you know. I'm not some cheap demon.
+
+[BAR_TALK_PHASE000_020_000]
+RU: Милый. Милый. Милый.
+EN: Darling. Darling. Darling.
+
+[BAR_TALK_PHASE000_020_010]
+RU: Хе-хе, просто захотелось тебя позвать. Так тебя люблю-ю.
+EN: Ehehe! I just felt like saying your name. I looove you.
+
+[BAR_TALK_PHASE000_030_000]
+RU: Тост — странная штука, да? Хоть пить можно и одному, но...
+EN: Toasting is funny, isn't it? You can drink perfectly well on your own.
+
+[BAR_TALK_PHASE000_030_010]
+RU: ...Стоит нам вдвоём чокнуться, как миг становится ещё вкуснее.
+EN: But just clinking our glasses together makes the moment taste even sweeter.
+
+[BAR_TALK_PHASE000_040_000]
+RU: Милый, есть выпивка, которую ты не любишь?
+EN: Are there any drinks you don't like, Darling?
+
+[BAR_TALK_PHASE000_040_010]
+RU: Хочу знать не только то, что тебе нравится, но и то, что не нравится.
+EN: I want to know what you hate, too. Not just what you love.
+
+[BAR_TALK_PHASE000_050_000]
+RU: «День отдыха для печени» — это ведь день, когда печень отдыхает?
+EN: Everyone says your liver needs a day off now and then, right?
+
+[BAR_TALK_PHASE000_050_010]
+RU: Раз уж выходной, надо весело выпить, иначе какой же это отдых!
+EN: But what's a day off without a nice drink to enjoy it?
+
+[BAR_TALK_PHASE000_060_000]
+RU: Адский алкоголь пришёлся тебе по вкусу?
+EN: Is Hell's liquor to your liking?
+
+[BAR_TALK_PHASE000_060_010]
+RU: Грех сладок, словно мёд. Ведь сырьём служит особый «дух».
+EN: Sin tastes sweeter than honey. We make it with some very special spirits, you see.
+
+[BAR_TALK_PHASE000_070_000]
+RU: В том, чтобы стараться и быть нормальным, нет плохого. Но и не стараться, и сходить с ума — тоже неплохо, правда?
+EN: There's nothing wrong with working hard or being sensible. But there's nothing wrong with taking it easy or going crazy, either.
+
+[BAR_TALK_PHASE000_070_010]
+RU: Ты такой, какой есть, и в этом нет ничего плохого.
+EN: There's nothing wrong with you, just the way you are.
+
+[BAR_TALK_PHASE000_080_000]
+RU: Мне бы не хотелось, чтобы ты заходил в ту дальнюю комнату.
+EN: I'd rather you didn't go into that back room.
+
+[BAR_TALK_PHASE000_080_010]
+RU: Там есть то, что я не хочу показывать. То, что нынешней мне уже не идёт.
+EN: There are things I don't want you to see. Things that don't suit who I am anymore.
+
+[BAR_TALK_PHASE000_090_000]
+RU: Говорят: пей вино, но не давай вину пить тебя...
+EN: They say you should drink the liquor, not let the liquor drink you...
+
+[BAR_TALK_PHASE000_090_010]
+RU: Но если тебя выпью я, милый, ты ведь не против?
+EN: But you wouldn't mind letting me drink you up, would you, Darling?
+
+[BAR_TALK_PHASE000_100_000]
+RU: Люди держат в голове собственный ад — каждый свой. И у каждого ада есть свой демон.
+EN: Humans keep their own little Hells inside their heads. And each Hell has a demon to match.
+
+[BAR_TALK_PHASE000_100_010]
+RU: Алкоголь, любовь, радиоволны... чего только нет, правда?
+EN: Drink, romance, radio waves... all sorts, you know?
+
+[BAR_TALK_PHASE000_110_000]
+RU: Знаешь, милый, до меня кое-что дошло.
+EN: Hey, Darling, I've just realized something.
+
+[BAR_TALK_PHASE000_110_010]
+RU: Наливаешь — рюмка тяжелеет, а выпьешь — на душе легче. Вот уж загадка мироздания.
+EN: Pouring a drink makes your glass heavier, but drinking it makes your heart lighter. One of life's great mysteries.
+
+[BAR_TALK_PHASE000_120_000]
+RU: Милый, знаешь, что такое «счастливый час»?
+EN: Have you heard of happy hour, Darling?
+
+[BAR_TALK_PHASE000_120_010]
+RU: Час счастья, да? Повторим двадцать четыре раза — и каждый день будет счастливый!
+EN: That's one happy hour, right? Repeat it twenty-four times, and every day's a happy day!
+
+[BAR_TALK_PHASE000_130_000]
+RU: Милый! Говорят, выпивка становится вкуснее, если дать ей «поспать».
+EN: Darling! They say liquor tastes better if you let it rest.
+
+[BAR_TALK_PHASE000_130_010]
+RU: Может, и я... чем больше сплю, тем соблазнительнее становлюсь?
+EN: So if I get lots of beauty sleep, maybe I'll be an even more irresistible demon?
+
+[BAR_TALK_PHASE000_140_000]
+RU: Цель — одна рюмка в день?
+EN: Aiming for one drink a day?
+
+[BAR_TALK_PHASE000_140_010]
+RU: ...Отлично! Норма по первой рюмке выполнена! Переходим к следующей!
+EN: All right! Quota met! On to the next one!
+
+[BAR_TALK_PHASE000_150_000]
+RU: Эй-эй-эй-э-эй! Э-эй!
+EN: Whoo whoo whoo whooo! Whooo!
+
+[BAR_TALK_PHASE000_150_010]
+RU: ...Слушай, милый. А что вообще значит «эй»?
+EN: Hey, Darling... what does "whoo" even mean?
+
+[BAR_TALK_PHASE000_160_000]
+RU: Милый, пить в чистом виде — удел тех, кто чист душой?
+EN: Drinking straight is for straight shooters, right, Darling?
+
+[BAR_TALK_PHASE000_160_010]
+RU: Тогда и я скажу от чистого сердца! Обожа-аю тебя!
+EN: Then I'll tell it to you straight, too! I looove you!
+
+[BAR_TALK_PHASE000_170_000]
+RU: Выпить по чуть-чуть — это же выпить совсем немного?
+EN: A quick drink means you only have a little, right?
+
+[BAR_TALK_PHASE000_170_010]
+RU: А если сложить много «чуть-чуть»... можно выпить много! Математика!
+EN: So if I have lots of quick drinks... that adds up to a lot! Math!
+
+[BAR_TALK_PHASE000_180_000]
+RU: Милый. Похмелье ведь бывает потому, что наступает следующий день?
+EN: A hangover only happens the morning after, right, Darling?
+
+[BAR_TALK_PHASE000_180_010]
+RU: Значит, нужно просто не заканчивать сегодняшний. Хи-хи, теперь можно чокаться бесконечно!
+EN: So we just have to keep today from ending. Hee hee! Now we can toast forever!
+
+[BAR_TALK_PHASE000_190_000]
+RU: Милый, вопрос с тремя вариантами ответа. Я тебе нравлюсь? Очень нравлюсь? Или ты меня любишь?
+EN: Here's a multiple-choice question, Darling. Do you like me? Really like me? Or love me?
+
+[BAR_TALK_PHASE000_190_010]
+RU: ...Ой? Все ответы правильные?
+EN: Oh? Were all the answers right?
+
+[BAR_TALK_PHASE000_200_000]
+RU: У людей в голове ангел и демон всё время ссорятся, да?
+EN: There's always an angel and a demon fighting inside every human's head, right?
+
+[BAR_TALK_PHASE000_200_010]
+RU: Ангел говорит: «Ещё одну!», а демон: «Ещё две!» Вот так.
+EN: The angel says, "One more drink!" And the demon says, "Two more drinks!"
+
+[BAR_TALK_PHASE000_210_000]
+RU: Говорят, пить надо с чувством меры...
+EN: They say to drink in moderation...
+
+[BAR_TALK_PHASE000_210_010]
+RU: Слушай, милый. А где продают это чувство меры?
+EN: Hey, Darling, where can I buy some moderation?
+
+[BAR_TALK_PHASE000_220_000]
+RU: Милый, знаешь, какой главный минус алкоголя?
+EN: Do you know liquor's one weakness, Darling?
+
+[BAR_TALK_PHASE000_220_010]
+RU: Выпьешь — и его нет! Значит, я лучше алкоголя!
+EN: Drink it, and it's gone! That means I'm stronger than liquor!
+
+[BAR_TALK_PHASE000_230_000]
+RU: Столько раз сказала «Выпьем!», что слово уже потеряло смысл. Вот бы придумать какой-нибудь другой клич...
+EN: I've said "Cheers!" so much the word's starting to lose all meaning. If only I could come up with something else to say...
+
+[BAR_TALK_PHASE000_230_010]
+RU: Например: «Rim de Lacent!»? А-ха-ха. Получится коронная фраза другой демоницы.
+EN: Rim de Lacent! How about that? Ahaha. That'd be another demon's catchphrase.
+
+[BAR_TALK_PHASE000_240_000]
+RU: Говорят, у виски есть «доля ангелов».
+EN: Apparently, whisky has something called the "angel's share."
+
+[BAR_TALK_PHASE000_240_010]
+RU: ...А где доля демонов?!
+EN: Where's the demon's share?!
+
+[BAR_TALK_PHASE000_250_000]
+RU: Раньше моей работой было отвечать на людские молитвы.
+EN: It used to be my job to answer human prayers.
+
+[BAR_TALK_PHASE000_250_010]
+RU: Так что твоё желание я знаю ещё до того, как услышу, милый! ...Ты ведь хочешь быть со мной, верно?
+EN: So I know what you wish for before you even ask, Darling! You want to stay with me, right?
+
+[BAR_TALK_PHASE010_000_000]
+RU: Все души, приходящие в Пандемониум, ищут спасения от страданий реальности.
+EN: Every soul that comes to Pandemonium is looking for relief from the pain of reality.
+
+[BAR_TALK_PHASE010_000_010]
+RU: А ведь твоя душа так прекрасна, милый. Реальность — несправедливое место.
+EN: Your soul is so beautiful, Darling. Reality really is an unfair place, isn't it?
+
+[BAR_TALK_PHASE010_010_000]
+RU: Меня просили о спасении, сами желали, чтобы я протянула руку, но сами ругают алкоголь.
+EN: They asked me to save them. I only reached out because they wanted me to. But everyone speaks so badly of liquor.
+
+[BAR_TALK_PHASE010_010_010]
+RU: А я всего лишь предложила людям, которые искали спасения, рюмку...
+EN: All I did was offer a glass to humans looking for salvation.
+
+[BAR_TALK_PHASE010_020_000]
+RU: Раньше мне хотелось, чтобы люди, молившиеся мне, улыбались и сегодня, и завтра...
+EN: I used to want the humans who prayed to me to smile again tomorrow.
+
+[BAR_TALK_PHASE010_020_010]
+RU: А теперь хочу, чтобы они улыбались, даже если завтра не наступит. Странно, да?
+EN: Now I just want them to smile, even if tomorrow never comes. Funny, isn't it?
+
+[BAR_TALK_PHASE010_030_000]
+RU: Знаешь, милый. Мне снится, как мы с тобой снова и снова прощаемся.
+EN: Hey, Darling. I keep dreaming that we've said goodbye, over and over.
+
+[BAR_TALK_PHASE010_030_010]
+RU: Но в конце мы всегда снова пьём здесь. Странный сон, правда?
+EN: But in the end, we always wind up toasting here again. Strange dreams, huh?
+
+[BAR_TALK_PHASE010_040_000]
+RU: Раньше голоса, звавшие меня по имени, звучали как молитвы.
+EN: Once, the voices calling my name sounded like prayers.
+
+[BAR_TALK_PHASE010_040_010]
+RU: А теперь немного страшно вслушиваться: молитва это или проклятие.
+EN: Now I'm a little afraid to listen closely enough to tell whether they're prayers or curses.
+
+[BAR_TALK_PHASE010_050_000]
+RU: Я просто хотела сделать кого-нибудь счастливым. Почему же так?
+EN: All I wanted was to make someone happy. Why does it turn out like this?
+
+[BAR_TALK_PHASE010_050_010]
+RU: Всё, что я предлагаю, всегда делает кого-нибудь несчастным.
+EN: Whatever I offer always ends up making someone miserable.
+
+[BAR_TALK_PHASE010_060_000]
+RU: Говорят: лучше царствовать в аду, чем прислуживать в раю... да?
+EN: "Better to reign in Hell than serve in Heaven." That's how the saying goes, but...
+
+[BAR_TALK_PHASE010_060_010]
+RU: Лучше быть моим в аду, чем рабом в реальности... Ты так не думаешь?
+EN: "Better to be my Darling in Hell than serve in reality." Don't you think?
+
+[BAR_TALK_PHASE010_070_000]
+RU: Люди такие глупые, правда?
+EN: Humans are so foolish, aren't they?
+
+[BAR_TALK_PHASE010_070_010]
+RU: Лучше ведь поднимать рюмку, чем возносить молитвы.
+EN: They'd be happier raising a glass than praying to a god.
+
+[BAR_TALK_PHASE010_080_000]
+RU: Ты так вкусно пьёшь, милый.
+EN: You always look like you're really enjoying your drink, Darling.
+
+[BAR_TALK_PHASE010_080_010]
+RU: Хи-хи, я рада. Мне ведь хотелось доказать, что даже демоница может кого-то спасти.
+EN: Hee hee! That makes me happy. I wanted to prove that even a demon could save someone.
+
+[BAR_TALK_PHASE010_090_000]
+RU: Когда же я в последний раз вот так пила с кем-то, просто чтобы вместе повеселиться?
+EN: When was the last time I shared a drink like this, just to enjoy someone's company?
+
+[BAR_TALK_PHASE010_090_010]
+RU: Спасибо, милый. С тех пор как я стала демоницей, я совсем забыла о таких мгновениях.
+EN: Thank you, Darling. Ever since I became a demon, I'd forgotten what moments like these felt like.
+
+[BAR_TALK_PHASE010_100_000]
+RU: Я рада, что ты существуешь, милый.
+EN: I'm so glad you exist, Darling.
+
+[BAR_TALK_PHASE010_100_010]
+RU: У меня нет памятных дат, но день, когда мы впервые подняли тост, может стать такой датой?
+EN: I don't have any anniversaries, but maybe the day we first toasted together could be one?
+
+[BAR_TALK_PHASE010_110_000]
+RU: Милый, мне нравится выпивка. Милый, я люблю выпивку!
+EN: Darling, I like toasts. No, Darling, I LOVE TOASTS!
+
+[BAR_TALK_PHASE010_110_010]
+RU: По праздникам! С горя! С похмелья! Люблю выпивку! ...Что, ты тоже, милый? Хорошо, значит выпьем
+EN: Celebrating! Drowning our sorrows! Hair of the dog! All of it, aaall of it! Huh? You too, Darling? Very well. Then a "toast" is what you shall have!
+
+[BAR_TALK_PHASE010_120_000]
+RU: Интересно, несчастные люди хотят, чтобы завтра стало счастливым?
+EN: Do humans who are suffering want someone to make tomorrow happier?
+
+[BAR_TALK_PHASE010_120_010]
+RU: Или хотят забыть страдания хотя бы на эту ночь?
+EN: Or do they just want to forget the pain, even if it's only for tonight?
+
+[BAR_TALK_PHASE010_130_000]
+RU: Люди тем сильнее винят себя, чем больше хотят прощения.
+EN: The more humans want forgiveness, the harder they are on themselves.
+
+[BAR_TALK_PHASE010_130_010]
+RU: Сколько я ни заставлю их выпить, себя они так и не могут простить.
+EN: No matter how many drinks I give them, they still can't forgive themselves.
+
+[BAR_TALK_PHASE010_140_000]
+RU: Милый. Мне кажется, я неплохо разбираюсь в людях.
+EN: I like to think I know a lot about humans, Darling.
+
+[BAR_TALK_PHASE010_140_010]
+RU: Но как сделать их счастливыми — этого я до сих пор толком не понимаю.
+EN: But the one thing I still can't figure out is how they can be happy.
+
+[BAR_TALK_PHASE010_150_000]
+RU: Милый, некоторые люди краснеют, когда пьют, да?
+EN: Some humans go red in the face when they drink, right, Darling?
+
+[BAR_TALK_PHASE010_150_010]
+RU: Может, это тело само говорит: «Мне ве-есело!»? Так мило.
+EN: Is that their body announcing, "I'm having fuuun!" all on its own? How cute!
+
+[BAR_TALK_PHASE010_160_000]
+RU: С тобой мне хорошо, даже когда мы молчим, милый.
+EN: When I'm with you, Darling, I'm happy even when neither of us says a word.
+
+[BAR_TALK_PHASE010_160_010]
+RU: ...Ой? Я всё это время без умолку болтаю? Правда?
+EN: Huh? I've been talking this whole time? Have I really?
+
+[BAR_TALK_PHASE010_170_000]
+RU: В Пандемониуме есть три немного необычные картины.
+EN: There are three rather unusual paintings in Pandemonium.
+
+[BAR_TALK_PHASE010_170_010]
+RU: На них кое-что постыдное, так что не вздумай их искать, ладно?
+EN: They show some embarrassing things, so don't go looking for them, okay?
+
+[BAR_TALK_PHASE010_180_000]
+RU: Милый, мне кажется, раньше я была куда величественнее!
+EN: I feel like I used to be something much grander, Darling!
+
+[BAR_TALK_PHASE010_180_010]
+RU: Кем-то величественным... величественным... э-э... ну очень величественным!
+EN: A grand... a grand... um... a really, really grand something!
+
+[BAR_TALK_PHASE020_000_000]
+RU: Слушай, милый. Не обязательно жить через силу, достаточно того, что мы можем пить вместе, правда?
+EN: Hey, Darling, you don't have to force yourself to live. As long as you can share a toast with me, that's enough, right?
+
+[BAR_TALK_PHASE020_000_010]
+RU: Давай ещё больше предадимся пороку вдвоём?
+EN: Let's sink a little deeper into depravity together, okay?
+
+[BAR_TALK_PHASE020_010_000]
+RU: Пока я не встретила тебя, я была одна.
+EN: Until I met you, I was alone.
+
+[BAR_TALK_PHASE020_010_010]
+RU: А теперь, узнав твой вкус, я уже не смогу снова быть в одиночестве.
+EN: Now that I've had a taste of you, I can't go back to being alone.
+
+[BAR_TALK_PHASE020_020_000]
+RU: Милый. Тебя достаточно хвалят, говорят, какой ты молодец?
+EN: Do people tell you "well done" often enough, Darling?
+
+[BAR_TALK_PHASE020_020_010]
+RU: Я всегда готова тебя похвалить. Ведь я демоница и вижу, как прекрасна твоя душа.
+EN: I'll say it anytime you want. I'm a demon. I can see how beautiful your soul is.
+
+[BAR_TALK_PHASE020_030_000]
+RU: Говорят, люди считают, что первая любовь не приносит плодов.
+EN: Humans say your first love never bears fruit.
+
+[BAR_TALK_PHASE020_030_010]
+RU: Такое бывшей богине плодородия не говорят! У меня она точно принесёт плоды!
+EN: You can't say that to a former goddess of fertility! I'll make it bear fruit. Just you watch!
+
+[BAR_TALK_PHASE020_040_000]
+RU: И слабым, и сильным — я обожаю тебя любым, милый.
+EN: Weak or strong, Darling, I love you just the same.
+
+[BAR_TALK_PHASE020_040_010]
+RU: Но когда ты станешь сильным, будешь ли по-прежнему любить меня?
+EN: But once you're strong, will you still love me, too?
+
+[BAR_TALK_PHASE020_050_000]
+RU: Боишься меня? Да, конечно. Я ведь демоница.
+EN: Are you afraid of me? Of course you are. I'm a demon.
+
+[BAR_TALK_PHASE020_050_010]
+RU: Но прошу, поверь хотя бы в то, что я пугаю тебя вовсе не потому, что хочу напугать.
+EN: But please believe me when I say I'm not doing it because I want to scare you.
+
+[BAR_TALK_PHASE020_060_000]
+RU: Милый. Даже если когда-нибудь ты меня возненавидишь...
+EN: Even if, someday, you stop loving me, Darling...
+
+[BAR_TALK_PHASE020_060_010]
+RU: Пожалуйста, не делай вид, что мы не пили сегодня вместе.
+EN: Please don't pretend today's toast never happened.
+
+[BAR_TALK_PHASE020_070_000]
+RU: «Средство от похмелья» — немного страшное лекарство, не находишь?
+EN: What if motion sickness pills work on being drunk, too? Pretty terrifying, right?
+
+[BAR_TALK_PHASE020_070_010]
+RU: Ведь оно может остановить мою силу... Может, аптекари — наследники экзорцистов?
+EN: That would put a stop to my power... Could pharmacies be carrying on the tradition of exorcism?
+
+[BAR_TALK_PHASE020_080_000]
+RU: Я хочу тебя спасти. Правда.
+EN: I want to save you. I really do.
+
+[BAR_TALK_PHASE020_080_010]
+RU: Но и отпускать тебя не хочу. Потому и хочу сделать тебя счастливым здесь.
+EN: But I don't want to let you go. So I want to make you happy here.
+
+[BAR_TALK_PHASE020_090_000]
+RU: «Плохо от выпивки»... не надо говорить, будто это алкоголь плохой.
+EN: I wish people wouldn't call it a "bad buzz." It makes the liquor sound like the bad guy.
+
+[BAR_TALK_PHASE020_090_010]
+RU: Я плохая девочка, разве этого мало? ...Хе-хе, похвали меня?
+EN: The only bad girl around here is me! Ehehe... Aren't I clever?
+
+[BAR_TALK_PHASE020_100_000]
+RU: «Жить» — всего лишь слово, придуманное людьми. В мире можно только существовать или не существовать.
+EN: "Living" is just a word humans made up. All that matters is whether you exist or not.
+
+[BAR_TALK_PHASE020_100_010]
+RU: Можешь не обращать внимания на всё, что тебя мучает. Мне достаточно того, что ты существуешь.
+EN: You can ignore everything that makes you suffer. As long as you exist, that's enough for me.
+
+[BAR_TALK_PHASE020_110_000]
+RU: Часто говорят, что любить — значит отдавать.
+EN: They always say love is something you give, right?
+
+[BAR_TALK_PHASE020_110_010]
+RU: Вот я и наливаю тебе свою любовь щедрой рукой.
+EN: That's why I'm pouring so much love into you.
+
+[BAR_TALK_PHASE020_120_000]
+RU: Демоны исполняют людские желания, знаешь.
+EN: Demons exist to grant humans their wishes, you know.
+
+[BAR_TALK_PHASE020_120_010]
+RU: Поэтому я и уверена, что люди любят погибель.
+EN: That's why I'm certain humans love their own ruin.
+
+[BAR_TALK_PHASE020_130_000]
+RU: Золото или серебро — что тебе милее, милый?
+EN: Gold or silver. Which do you like better, Darling?
+
+[BAR_TALK_PHASE020_130_010]
+RU: Я? Я не люблю ни то, ни другое.
+EN: Me? I hate them both.
+
+[BAR_TALK_PHASE020_140_000]
+RU: Порой у тебя такое выражение лица, словно ты кто-то чужой, милый.
+EN: Sometimes you get this look, Darling, like you're someone I've never met.
+
+[BAR_TALK_PHASE020_140_010]
+RU: Но ты ведь всё ещё ты? Правда?
+EN: But you're still you, right? You are, aren't you?
+
+[BAR_TALK_PHASE030_000_000]
+RU: Милый. Ты что, думаешь, что сможешь попасть в рай?
+EN: You don't really think you're going to Heaven, do you, Darling?
+
+[BAR_TALK_PHASE030_000_010]
+RU: Нет? Вот и хорошо. Поэтому я сделаю тебя счастливым здесь, в аду.
+EN: Of course not, right? Good. So I'll make you happy here in Hell.
+
+[BAR_TALK_PHASE030_010_000]
+RU: Ты, только ты — мой милый.
+EN: You, and only you, are my Darling.
+
+[BAR_TALK_PHASE030_010_010]
+RU: Твоя душа тому доказательство. Я ведь демоница. Я вижу, как прекрасна твоя душа.
+EN: Your soul proves it. I'm a demon. I know how beautiful your soul is.
+
+[BAR_TALK_PHASE030_020_000]
+RU: Даже если покинешь ад, сам ад никуда не исчезнет.
+EN: Even if you get out of Hell, that doesn't mean Hell will disappear.
+
+[BAR_TALK_PHASE030_020_010]
+RU: Тебе остаётся только поладить с адом... и со мной.
+EN: You have no choice but to get along with Hell. And with me.
+
+[BAR_TALK_PHASE030_030_000]
+RU: Милый, говорят, любовь слепа, да?
+EN: They say love is blind, right, Darling?
+
+[BAR_TALK_PHASE030_030_010]
+RU: Но я-то тебя прекрасно вижу... только тебя!
+EN: But I can see you perfectly well. It's everyone else I can't see!
+
+[BAR_TALK_PHASE030_040_000]
+RU: Ни за что, ни за что, ни за что не дам себя изгнать.
+EN: I will never, ever, ever let you exorcise me.
+
+[BAR_TALK_PHASE030_040_010]
+RU: Ведь без меня ты пропадёшь.
+EN: You can't manage without me.
+
+[BAR_TALK_PHASE030_050_000]
+RU: Так тебя люблю, что хочется съесть целиком.
+EN: I love you so much I could eat you aaall up.
+
+[BAR_TALK_PHASE030_050_010]
+RU: В буквальном смысле.
+EN: I mean that literally.
+
+[BAR_TALK_PHASE030_060_000]
+RU: Милый. От меня тебе не сбежать.
+EN: You can't run from me, Darling.
+
+[BAR_TALK_PHASE030_060_010]
+RU: Люди должны знать: от демона не сбегают.
+EN: Humans should know by now. You don't run from a demon.
+
+[BAR_TALK_PHASE030_070_000]
+RU: Я счастлива, что могу поднять с тобой тост.
+EN: Sharing a toast with you makes me happy.
+
+[BAR_TALK_PHASE030_070_010]
+RU: Чтобы эти мгновения длились вечно, скорее умри. Умри же!
+EN: So hurry up and die, and this will last forever. Die for me.
+
+[BAR_TALK_PHASE030_080_000]
+RU: Знаешь, милый, мне хочется верить всему, что касается тебя.
+EN: You know, Darling, I want to believe anything you tell me.
+
+[BAR_TALK_PHASE030_080_010]
+RU: Но мне ведь послышалось, что ты хочешь запереть ад, да?
+EN: But I must have misheard the part about closing Hell, right? Right?
+
+[BAR_TALK_PHASE030_090_000]
+RU: Знаешь, милый, мне достаточно того, что ты счастлив.
+EN: You know, Darling, as long as you're happy, that's enough for me.
+
+[BAR_TALK_PHASE030_090_010]
+RU: Значит, и тебе достаточно того, что счастлива я, правда? ...Хе-хе, мы мыслим одинаково! Умрём?
+EN: So as long as I'm happy, that's enough for you too, right? Ehehe! We're in agreement! Let's die, okay?
+
+[BAR_TALK_PHASE030_100_000]
+RU: О «падении» говорят так, будто это что-то плохое.
+EN: People make "falling into depravity" sound like such a bad thing.
+
+[BAR_TALK_PHASE030_100_010]
+RU: Но ведь, упав, ты встретил меня, милый... Хи-хи, разве ты не сорвал джекпот?
+EN: But you found me at the bottom of that fall, Darling... Hee hee! Sounds more like you hit the jackpot!
+
+[BAR_TALK_PHASE030_110_000]
+RU: Милый! А с чего начинается измена?
+EN: Where do you draw the line on cheating, Darling?
+
+[BAR_TALK_PHASE030_110_010]
+RU: Если ты встретился взглядом с чужой рюмкой? Или если это рюмка смотрела на тебя?
+EN: If you lock eyes with a drink that isn't mine? Or if it's the drink that's eyeing you?
+
+[BAR_TALK_PHASE030_120_000]
+RU: Милый. С сегодняшнего дня я стану великодушной демоницей.
+EN: Starting today, I'm going to be a generous demon, Darling.
+
+[BAR_TALK_PHASE030_120_010]
+RU: Можешь убежать. На три шага. С четвёртого начнётся адский чемпионат по догонялкам.
+EN: You can run away. Three steps. On the fourth, it's the Hell Tag Championships.
+
+[BAR_TALK_CHALLENGE_000_000]
+RU: У тебя талант делать меня ненасытной, милый.
+EN: You have a knack for making me greedy, Darling.
+
+[BAR_TALK_CHALLENGE_000_010]
+RU: Мне мало любить тебя — хочется, чтобы и ты меня любил.
+EN: Loving you isn't enough. I can't help wanting you to love me back.
+
+[BAR_TALK_CHALLENGE_010_000]
+RU: Реальность странная, правда?
+EN: Reality's got it all wrong, hasn't it?
+
+[BAR_TALK_CHALLENGE_010_010]
+RU: Даже я, демоница, вижу, как прекрасна твоя душа.
+EN: Even a demon like me can see how beautiful your soul is.
+
+[BAR_TALK_CHALLENGE_020_000]
+RU: Хочу узнать тебя, милый. Наверное, стоит узнать что-нибудь одно, и мне захочется узнать ещё больше.
+EN: I want to know all about you, Darling. I bet every little thing I learn will just make me want to know more.
+
+[BAR_TALK_CHALLENGE_020_010]
+RU: А когда узнаю всё? Хе-хе. Хочу всё это в тебе полюбить.
+EN: And once I know everything? Ehehe! I want to love every bit of it.
+
+[BAR_TALK_CHALLENGE_030_000]
+RU: Моя любовь к тебе, милый, не слишком крепкая? Но разбавлять её не хочется.
+EN: Is my love for you a little too strong, Darling? I don't want to water it down, though.
+
+[BAR_TALK_CHALLENGE_030_010]
+RU: Хочу, чтобы ты распробовал меня в чистом виде.
+EN: I want you to savor me undiluted.
+
+[BAR_TALK_CHALLENGE_040_000]
+RU: Со мной можно не стараться выглядеть крутым.
+EN: You don't have to try to look cool around me, you know.
+
+[BAR_TALK_CHALLENGE_040_010]
+RU: ...А то, что ты всё равно кажешься мне крутым, — это уже моя причуда.
+EN: If you look cool to me anyway, that's on me.
+
+[BAR_TALK_CHALLENGE_080_000]
+RU: Говорят, алкоголь — лучшее из ста лекарств...
+EN: They call liquor the best of a hundred medicines...
+
+[BAR_TALK_CHALLENGE_080_010]
+RU: То есть, если смешать сто видов алкоголя, получится самое сильное лекарство?
+EN: So if we mix a hundred kinds of liquor, wouldn't that make the strongest medicine of all?
+
+[BAR_TALK_CHALLENGE_081_000]
+RU: Я отлично умею хранить алкоголь.
+EN: I'm really good at holding my liquor.
+
+[BAR_TALK_CHALLENGE_081_010]
+RU: За ночь во мне столько умещается!
+EN: I can hold any number of bottles in a single night. Every last drop, right here inside me.
+
+[BAR_TALK_CHALLENGE_082_000]
+RU: Знаешь, что пить натощак вредно?
+EN: Did you know it's bad to drink on an empty stomach?
+
+[BAR_TALK_CHALLENGE_082_010]
+RU: Милый. Давай сначала наполним живот алкоголем, а потом уже выпьем.
+EN: Let's fill up on liquor before we drink, Darling.
+
+[BAR_TALK_CHALLENGE_083_000]
+RU: Говорят, от выпивки всё идёт кругом, да?
+EN: They say a drink can make your head spin, right?
+
+[BAR_TALK_CHALLENGE_083_010]
+RU: Может, покружиться в другую сторону, и всё вернётся на место?
+EN: So if you spin round and round the other way, wouldn't that undo it?
+
+[BAR_TALK_CHALLENGE_084_000]
+RU: Милый, знаешь, что такое социальный алкоголизм?
+EN: Ever heard of "booze bonding," Darling?
+
+[BAR_TALK_CHALLENGE_084_010]
+RU: Чем больше пьём, тем ближе становимся! Сколько же рюмок осталось до свадьбы?
+EN: The more we drink, the closer we get! So how many drinks till we get married?
+
+[BAR_TALK_CHALLENGE_085_000]
+RU: Похмелье — подарок от себя вчерашней...
+EN: A hangover is a gift from yesterday's you...
+
+[BAR_TALK_CHALLENGE_085_010]
+RU: Требую возврат!
+EN: Return to sender! I want a refund!
+
+[BAR_TALK_CHALLENGE_086_000]
+RU: Я быстро всё усваиваю.
+EN: I absorb new things like a sponge.
+
+[BAR_TALK_CHALLENGE_086_010]
+RU: Правда, только алкоголь!
+EN: Only when it's liquor, though!
+
+[BAR_TALK_CHALLENGE_087_000]
+RU: Выпьем! По полной! И снова выпьем!
+EN: Toast! We're toast! One more toast!
+
+[BAR_TALK_CHALLENGE_087_010]
+RU: Хоть победа, хоть поражение, а всё равно можно выпить! Ад — это просто рай!
+EN: Win or lose, we still get to toast. Hell really is Heaven!
+
+[BAR_TALK_CHALLENGE_088_000]
+RU: Бум-тара-бум-тара! Бум-тара-бу-ум!
+EN: Dum-daka dum-daka! Dum-daka duuum!
+
+[BAR_TALK_CHALLENGE_088_010]
+RU: Хе-хе. Прямо как праздник в аду, правда?
+EN: Ehehe! Doesn't it have that Hell festival feel?
+
+[BAR_TALK_CHALLENGE_089_000]
+RU: Я даже пьяная никогда не теряю память!
+EN: I never, ever black out when I'm drunk!
+
+[BAR_TALK_CHALLENGE_089_010]
+RU: Ведь потерянных воспоминаний я не помню!
+EN: Because I don't remember ever blacking out!
+
+[BAR_TALK_CHALLENGE_090_000]
+RU: Некоторые, когда выпьют, рассказывают одно и то же по многу раз.
+EN: Some people tell the same story over and over when they drink.
+
+[BAR_TALK_CHALLENGE_090_010]
+RU: Кстати, милый, в который раз я это рассказываю?
+EN: By the way, Darling, how many times have I told you this one?
+
+[BAR_TALK_CHALLENGE_091_000]
+RU: Я из тех, кто даже пьяной может идти прямо.
+EN: I'm the sort who can walk in a straight line, even when I'm drunk.
+
+[BAR_TALK_CHALLENGE_091_010]
+RU: Но направление движения выбрать нельзя. Пожалуйста, отнеситесь с пониманием.
+EN: Direction of travel cannot be selected, however. Thank you for your understanding.
+
+[BAR_TALK_CHALLENGE_092_000]
+RU: Милый, мы ведь идеально подходим друг другу?
+EN: We're a perfect match, aren't we, Darling?
+
+[BAR_TALK_CHALLENGE_092_010]
+RU: Ты отвечаешь за выпивку, и я отвечаю за выпивку. Полное разделение труда.
+EN: You're in charge of drinking, and I'm in charge of drinking. A perfect division of labor.
+
+[BAR_TALK_CHALLENGE_093_000]
+RU: Милый! Кажется, сегодня я уже всё...
+EN: Darling! I think I might be done for tonight...
+
+[BAR_TALK_CHALLENGE_093_010]
+RU: Выпивка... выпивка слишком вкусная... Тяжело...
+EN: The liquor... it tastes too good... This could be serious.
+
+[BAR_TALK_CHALLENGE_094_000]
+RU: В моей любви к тебе, милый, ноль калорий.
+EN: My love for you has zero calories, Darling.
+
+[BAR_TALK_CHALLENGE_094_010]
+RU: Значит, можешь употреблять её сколько угодно. Бесконечная выпивка без ограничений.
+EN: So you can have as much as you like. An endless open bar.
+
+[BAR_TALK_CHALLENGE_095_000]
+RU: Хочу поразить тебя в сердце, милый...
+EN: I'd love to aim straight for your heart, Darling...
+
+[BAR_TALK_CHALLENGE_095_010]
+RU: Только где оно у тебя? Вот где печень, я знаю.
+EN: But where is your heart, anyway? I only know where to find your liver.
+
+[BAR_TALK_CHALLENGE_096_000]
+RU: Говорят, вино — драгоценная метла, что выметает печали!
+EN: They say liquor's a jeweled broom that sweeps your worries away!
+
+[BAR_TALK_CHALLENGE_096_010]
+RU: Хи-хи, ничего не понятно, правда?
+EN: Hee hee. No idea what that's supposed to mean, huh?
+
+[BAR_TALK_CHALLENGE_097_000]
+RU: Сойти с ума от любви и от алкоголя — в этом есть что-то похожее, правда?
+EN: Falling in love and falling over drunk... they're kinda similar, aren't they?
+
+[BAR_TALK_CHALLENGE_097_010]
+RU: Можно я скажу, что и в том и в другом виноват ты, милый?
+EN: Can I blame you for both, Darling?
+
+[BAR_TALK_CHALLENGE_099_000]
+RU: Милый, а что со мной будет, если я уйду на покой с поста демоницы алкоголя?
+EN: What would happen if I retired from being the demon of drink, Darling?
+
+[BAR_TALK_CHALLENGE_099_010]
+RU: Стану обычной девушкой? ...Хе-хе, тогда, может, устроиться к тебе в жёны!
+EN: Would I just be an ordinary girl? Ehehe... Then I could get a new job as your wife!
+
+[BAR_TALK_CHALLENGE_100_000]
+RU: Знаешь выражение "прожечь жизнь"?
+EN: Ever heard the old saying "Live drunk, die dreaming"?
+
+[BAR_TALK_CHALLENGE_100_010]
+RU: Алкоголь ведь тоже горит. Хм, напиться и умереть... хороший план
+EN: Get drunk, dream, die... Huh? Isn't that our date plan?
+
+[BAR_TALK_CHALLENGE_101_000]
+RU: Фамм-фамм-фамм-фамм.
+EN: Femme femme femme femme.
+
+[BAR_TALK_CHALLENGE_101_010]
+RU: Фамм.
+EN: Femme.
+
+[BAR_TALK_CHALLENGE_103_000]
+RU: Милый, почему, когда люди чокаются, рюмки поднимают так высоко?
+EN: Why do people raise their glasses so high when they toast, Darling?
+
+[BAR_TALK_CHALLENGE_103_010]
+RU: А, поняла! Хвастаемся перед ангелами! Выше, ещё выше!
+EN: Oh, I know! They're showing off to Heaven! Higher, higher!
+
+
+================================================================================
+3. СЮЖЕТНЫЕ СОБЫТИЯ
+================================================================================
+[Таблица: DA_LocalizeTextData_Event; записей: 189]
+Реплики Фам из сюжетных сцен, включая финалы и особые ветки.
+
+[EVE_000_000]
+RU: Как я рада, милый! Я всё время тебя ждала!
+EN: Oh, I'm so happy, Darling! I've been waiting for you for so, so long!
+
+[EVE_000_010]
+RU: Ты мне нравишься, так нравишься! Люблю тебя! Домой больше не отпущу. Отныне мы вместе — навечно, да?
+EN: I love you. I love you sooo much. I adore you. I won't let you go home. We're together forever, okay?
+
+[EVE_000_020]
+RU: Прошу сюда
+EN: This way.
+
+[EVE_000_030]
+RU: Я Фамм Суль. Демоница алкоголя, которой самой судьбой суждено соединиться с тобой, милый.
+EN: I'm Femme Soule. The demon of drink, fated to be bound to you, Darling.
+
+[EVE_000_040]
+RU: Хи-хи. Здесь бар, а я демоница алкоголя. Короче... давайте выпьем?
+EN: Hehe. This is a bar, and I'm the demon of drink. So, you know... shall we say cheers?
+
+[EVE_000_050]
+RU: За любовь и судьбу!
+EN: To love and fate.
+
+[EVE_000_060]
+RU: Ой? Ой-ой-ой-ой? Странно, странно, странно, ну странно же?
+EN: Huh? Wait, wait, wait. That's weird. That's so, so weird.
+
+[EVE_000_070]
+RU: Обычный человек уже должен был умереть от такого, да?!
+EN: A normal human would be dead after that!
+
+[EVE_000_080]
+RU: Адский алкоголь тебя не берёт... Любовь моя, неужели ты настолько порочный человек, дружащий с наслаждениями?
+EN: Hell's liquor didn't even faze you... Darling, you must be a very depraved human. You're no stranger to pleasure, are you?
+
+[EVE_000_090]
+RU: Но ничего страшного. Я помогу тебе дойти до экстаза!
+EN: But don't worry. I'll help you get there, and it'll feel sooo good!
+
+[EVE_000_100]
+RU: Опьяней от адского алкоголя, захлебнись им и излей душу — всю, до капли...
+EN: Get drunk on Hell's liquor, drown in it, and then puke it all out...
+
+[EVE_000_110]
+RU: Умрём? Ну, умрём же! Умрём! И тогда будем вместе навеки, да?
+EN: Let's die, okay? Die for me. Come on, let's just die. Then you'll be with me forever, see?
+
+[EVE_000_120]
+RU: А-ах... Как я рада... Я доведу тебя до экстаза!
+EN: Ahh... I'm so happy... Leave it to me. I'll take you all the way.
+
+[EVE_000_130]
+RU: Не-ет. Не пущу. Не уйдёшь. Потому что ты, милый, самой судьбой предназначен мне.
+EN: No, no. I won't let you go. I won't allow it. You're fated to be bound to me, Darling.
+
+[EVE_000_140]
+RU: Люди рождаются дважды. В первый раз — чтобы существовать, во второй — чтобы жить.
+EN: Humans are born twice. The first time is to exist, but the second time is to live.
+
+[EVE_000_150]
+RU: А раз так, то и умереть разок можно, правда?
+EN: So dying once is no big deal, right?
+
+[EVE_010_000]
+RU: ...Ммх... ...Нет... хватит... Я...
+EN: Nngh... No... I can't... I'm...
+
+[EVE_010_010]
+RU: ...Уэ-э...
+EN: Uuurgh...
+
+[EVE_010_020]
+RU: Уэ... уэ-э... Бу-э-э-э-э-э.
+EN: Hurk... Hurk... Bleeeurgh!
+
+[EVE_010_030]
+RU: ...Чтобы я, демоница, — и проиграла... Ты и правда чудо, любовь моя. Просто нечто... б-уэ...
+EN: A demon like me, actually losing. That's my Darling. You're amazing... Urp!
+
+[EVE_010_040]
+RU: ...Но ты ведь не думаешь, что на этом всё кончилось... да?
+EN: But you don't seriously think it ends here, do you?
+
+[EVE_010_050]
+RU: ...Это будет продолжаться снова и снова... вечно... До самой твоей смерти, любовь моя...
+EN: This will go on and on, Darling... Forever... until you die...
+
+[EVE_010_060]
+RU: Так что и следующую нашу игру сделаем поострее, ладно?
+EN: So next time, let's make it a thrilling round, okay?
+
+[EVE_010_070]
+RU: Захочешь продолжения — просто позови меня, ладно?
+EN: When you want more, come talk to me.
+
+[EVE_END01_000]
+RU: ...Хи-хи, ха-ха-ха...! Скончайся! Скончайся!
+EN: Heehee... Hahaha! Let go! Go on, let go!
+
+[EVE_END01_010]
+RU: А-ах, любовь моя. Любовь моя. Любовь моя. Теперь ты принадлежишь мне.
+EN: Ahh, Darling. Darling, Darling. Now you're mine.
+
+[EVE_END01_020]
+RU: Больше не нужно желать смерти. Ведь ты уже мёртв.
+EN: You don't have to wish you were dead anymore. You already are.
+
+[EVE_END01_030]
+RU: Больше не нужно желать исчезнуть. Исчезнуть я тебе не дам.
+EN: You don't have to wish you could disappear anymore. I won't let you.
+
+[EVE_END01_040]
+RU: Ад до краёв полон вечной боли.
+EN: Hell is filled with eternal pain.
+
+[EVE_END01_050]
+RU: Но и ласка, и побои — лишь продолжение одной и той же «боли»...
+EN: But whether it's a sweet caress or a deep thrashing... these are just extensions of that same pain.
+
+[EVE_END01_060]
+RU: А мы с тобой даже боль сможем сла-адко разделить, правда?
+EN: If it's you and me, we can share that sweet, sweet pain together, right?
+
+[EVE_021_000]
+RU: ...Ой-ой? Я победила?
+EN: What's this...? Did I just win?
+
+[EVE_021_010]
+RU: Всё? Хочешь кончить? Невмоготу? Можно. Излей всю душу, до капли, я разрешаю, ладно?
+EN: At your limit? Want to finish? Can't take it any longer? That's fine. You can let it all out, every last drop, okay?
+
+[EVE_021_020]
+RU: Ты всё ещё не выблевал всё до конца... Чего и следовало ожидать от моего милого.
+EN: Still haven't gotten it all out yet? That's my Darling, all right.
+
+[EVE_021_030]
+RU: Но ничего. Пока не насытишься, я составлю тебе компанию — сколько угодно раз.
+EN: But don't worry. I'll go as many rounds as it takes to satisfy you.
+
+[EVE_021_040]
+RU: До самой последней рюмки будем наслаждаться острой игрой, ладно?
+EN: Right down to the last glass, let's enjoy the thrill of the game.
+
+[EVE_022_000]
+RU: Э-э? Ты что, уже закончил?
+EN: What? You're about to finish already?
+
+[EVE_022_010]
+RU: Но-о... Ты ведь ещё совсем не насытился, правда?
+EN: But... you're nowhere near satisfied yet, are you?
+
+[EVE_022_020]
+RU: Милый мой. С возвращением. Что, уже захотелось... со мной?
+EN: Welcome back, Darling. In the mood to do it with me again already?
+
+[EVE_022_030]
+RU: Ничего. Сегодня ночью я буду с тобой до тех пор, пока ты, мой милый, не опустеешь до дна.
+EN: Don't worry, Darling. Tonight, I'll keep you company until I've squeezed every bit of you dry.
+
+[EVE_023_000]
+RU: А-ха-ха-ха-ха. Победа моя !!!
+EN: Ahahaha! I win!
+
+[EVE_023_010]
+RU: Ой-ой-о-ой? Уже всё? Тяжко? Хочешь прочиститься, чтобы стало легче?
+EN: What's this...? At your limit already? Does it hurt? Want to let it all out and feel better?
+
+[EVE_023_020]
+RU: Хи-хи, хорошо. Я дам тебе... закончить.
+EN: Hehe, okay. I'll let you finish.
+
+[EVE_023_030]
+RU: Хи-хи. С возвращением.
+EN: Heehee. Welcome back.
+
+[EVE_023_040]
+RU: Узнаю моего милого. Смотрю, ты снова полон сил.
+EN: That's my Darling. You're looking ready to go again.
+
+[EVE_023_050]
+RU: Ты ведь ещё можешь, правда? Этой ночью я тебя не отпущу, любовь моя, пока ты не умрёшь от удовольствия.
+EN: You can still keep going, can't you? Darling, I'm not letting you go tonight until you finish.
+
+[EVE_030_000]
+RU: ...Ой? Ой-ой-ой-о-ой...? Ключик, значит, ты всё-таки нашёл...
+EN: Oh? Well, well, well... So you went and found a key...
+
+[EVE_030_010]
+RU: ...Впрочем. Одним таким жалким ключиком со мной всё равно ничего не сделать, но...
+EN: Not that one shabby little key can do anything to me...
+
+[EVE_030_020]
+RU: Но... но всё же, всё же, ты ведь принадлежишь только мне, правда, любовь моя?
+EN: But... but still, you're my Darling. You're mine, right?
+
+[EVE_030_030]
+RU: Тебе ведь противна реальность, тебе тоскливо, тебе хочется сбежать — вот ты и пьёшь здесь в аду.
+EN: You're drinking in Hell because you hate reality, because you're miserable, because you want to escape.
+
+[EVE_030_040]
+RU: Так что, тебе ещё мало наших тостов, правда? Хочешь ещё и ещё распробовать ад вместе со мной, да?
+EN: So we haven't said cheers nearly enough times yet. You want to taste more of Hell with me, don't you?
+
+[EVE_030_045]
+RU: Ещё тост!
+EN: Let's say cheers again!
+
+[EVE_030_050]
+RU: А-ах, любовь моя. Как я рада! Я дам тебе насладиться самым отборным адом!
+EN: Ahh, Darling. I'm so happy! I've got a special taste of Hell in store for you!
+
+[EVE_030_055]
+RU: С меня хватит
+EN: I've had enough.
+
+[EVE_030_060]
+RU: Врунишка. Хотя в аду, вместе со мной, тебе ведь куда веселее, чем в реальности.
+EN: Liar. You know you're happier in Hell with me than back in reality.
+
+[EVE_040_000]
+RU: Милый, я вижу. Я вижу как твоя душа становится сильнее и сильнее.
+EN: I've noticed, Darling. Your soul is getting stronger. Sturdier.
+
+[EVE_040_010]
+RU: ...Так что, знаешь...
+EN: So, you see...
+
+[EVE_040_020]
+RU: Любовь моя, чтобы доставить тебе максимум удовольствия, мне ведь можно распуститься ещё сильнее, да?
+EN: I can let myself go a bit wild, right, Darling? Anything to leave you completely satisfied.
+
+[EVE_040_030]
+RU: Смертный час... такая ночь бывает раз в жизни. Значит, эту нашу ночь надо сделать поострее, да?
+EN: After all, you only get one last night. So we'd better make it a thrilling one.
+
+[EVE_050_000]
+RU: ...Значит, и золотой ключ ты тоже нашёл...?
+EN: So you found the Golden Key too...
+
+[EVE_050_010]
+RU: Для тебя, любовь моя, ключ — это то, что открывает путь к судьбе? Или то, что его закрывает?
+EN: Darling, is a key something that unlocks your fate? Or perhaps something that seals it away?
+
+[EVE_050_013]
+RU: То, что открывает
+EN: Something that unlocks it
+
+[EVE_050_015]
+RU: То, что закрывает
+EN: Something that seals it away
+
+[EVE_050_020]
+RU: Неверно! Твою судьбу, милый, не открыть и не закрыть.
+EN: No. Your fate can't be unlocked or sealed away, Darling.
+
+[EVE_050_030]
+RU: Ведь тебе суждено навеки остаться со мной в этом аду.
+EN: Because you're fated to stay here in Hell, with me, for all eternity.
+
+[EVE_060_000]
+RU: Милый. Захотелось... продолжения? Или тебя что-то тревожит?
+EN: Darling. Are you in the mood to keep going? Or perhaps something else is on your mind?
+
+[EVE_060_005]
+RU: Хочу с Фамм.
+EN: I want to play with Femme.
+
+[EVE_060_010]
+RU: А-а-ах... Узнаю моего милого. Но...! Ну раз так...! Да!!!
+EN: Ahhh... That's my Darling. But... Then... Yes!
+
+[EVE_060_020]
+RU: Этот ключик тебе ведь не нужен, правда?
+EN: You don't need a key like this, do you?
+
+[EVE_060_025]
+RU: Я хочу ключ.
+EN: I want the key.
+
+[EVE_060_030]
+RU: Э? Странно, странно, ну странно же? Ты ведь должен навеки остаться со мной в аду, милый?
+EN: Huh? That's wrong. Wrong, wrong, wrong. You're meant to be in Hell with me forever, Darling.
+
+[EVE_060_040]
+RU: Я... не собираюсь отпускать тебя живым.
+EN: I'm not letting you leave here alive.
+
+[EVE_060_050]
+RU: Хи-хи. Ха-ха. А-ха-ха-ха-ха-ха. Твой ключик, милый... я его проглотила.
+EN: Hehe. Haha. Ahahahaha. Your key... I went and swallowed it.
+
+[EVE_070_000]
+RU: Милый. Милый. Милый. Милый. Милый! Я сделаю тебя счастливым. Я спасу тебя. Поэтому...
+EN: Darling. Darling. Darling. Darling. Darling! I'll make you happy. I'll save you. So...
+
+[EVE_070_010]
+RU: ...Будем счастливы в аду, где есть только мы вдвоём.
+EN: Let's be happy together in a Hell all our own.
+
+[EVE_080_000]
+RU: Уф... Кажется, я всё-таки немного перебрала. Буду в дальней комнате. Позови, когда будешь готов...
+EN: Ugh... I think I had a little too much to drink this time. I'll be in the back room, so call for me when you're ready...
+
+[EVE_090_000]
+RU: А-а...? Милый у меня в комнате...?
+EN: Huuuh? You're in my room, Darling?
+
+[EVE_090_010]
+RU: Погоди, может... я сплю?
+EN: Wait, could it be... Am I dreaming?
+
+[EVE_090_020]
+RU: Но если это сон... то можно всё, правда?
+EN: But if this is a dream, I can do whatever I want, right?
+
+[EVE_090_030]
+RU: ...
+EN: ...
+
+[EVE_090_035]
+RU: Хи-хи-хи. Ты совершил «грех похоти»...
+EN: Hee hee! You've committed the Sin of Lust, dear...
+
+[EVE_090_033]
+RU: Вернуться в бар
+EN: Go back to the bar
+
+[EVE_090_036]
+RU: Остаться здесь
+EN: Stay here a little longer
+
+[EVE_090_040]
+RU: Милый, хорошие сны видел?
+EN: Darling, did you have sweet dreams?
+
+[EVE_090_050]
+RU: ...Только не упивайся снами слишком сильно, ладно? А то можешь больше не проснуться...
+EN: Just don't get too drunk on dreams and lose yourself in them, okay? You might never be able to wake up...
+
+[EVE_090_060]
+RU: Смотри не утони в своих снах, ладно?
+EN: Be careful not to drown in your dreams, okay?
+
+[EVE_100_000]
+RU: Доброе утро.
+EN: Good morning.
+
+[EVE_100_010]
+RU: Хи-хи. Милый, я ведь тебя предупреждала?
+EN: Hee hee. I warned you, didn't I, Darling?
+
+[EVE_100_020]
+RU: Ты слишком упился снами и утонул в них.
+EN: You got too drunk on dreams and drowned in them.
+
+[EVE_100_030]
+RU: Теперь ты уже не проснёшься от этого сна. Ведь мы будем вместе вечно.
+EN: You can never wake up from this dream now. Because we'll be together forever.
+
+[EVE_110_000]
+RU: Нгх... Нет... Не могу сдержаться...!
+EN: Nngh... No... I can't hold it back!
+
+[EVE_110_010]
+RU: ...Урп... Бу-э-э-э-э...
+EN: Urp... Bleeeurgh...
+
+[EVE_110_020]
+RU: ...Проиграла...
+EN: I lost...
+
+[EVE_110_030]
+RU: ...Милый, ты же на самом деле всё понимаешь? В реальности тебе не стать счастливым...
+EN: ...Hey, Darling. You've already realized it, haven't you? That you can't be happy in reality...
+
+[EVE_110_040]
+RU: ...Ведь тебе нужен этот покой. Покой здешнего ада, где есть я...
+EN: You need this Hell, don't you? The comfort of being here with me...
+
+[EVE_120_000]
+RU: Милый. Продолжим? Или... ты хочешь уйти?
+EN: Want to keep going, Darling? Or do you want to leave this place?
+
+[EVE_120_010]
+RU: Ладно. Больше я не стану тебе мешать.
+EN: It's okay, I won't get in your way anymore.
+
+[EVE_120_020]
+RU: Вот только реальность — ад похуже здешнего. Чем жить и мучиться, по-моему, лучше быть счастливым со мной.
+EN: It's just that reality is more hellish than Hell. Rather than live and suffer, I think you'd be happier with me, y'know?
+
+[EVE_120_030]
+RU: Хи-хи. Ты и правда чудо, любовь моя. Не пожалеешь. На этот раз я напою тебя адским алкоголем так, что ты умрёшь от удовольствия.
+EN: Hee hee. You really are my wonderful Darling. You won't regret it. This time, Hell's liquor will finish you off for sure.
+
+[EVE_120_040]
+RU: ...М-м...? Понятно... ...Тогда воспользуйся этим ключом...
+EN: Hmm? I see... Then go ahead and use this key...
+
+[EVE_120_050]
+RU: А-ха-ха. Ну ты даёшь, милый...
+EN: Ahaha. Oh, Darling...
+
+[EVE_120_060]
+RU: ...Только вот я тебе это не прощу.
+EN: That is the one thing that will never be forgiven.
+
+[EVE_END02_000]
+RU: ...Слушай...
+EN: Hey...
+
+[EVE_END02_010]
+RU: Милый. Бесполезно.
+EN: It's no use, Darling.
+
+[EVE_END02_020]
+RU: Только я могу сделать тебя счастливым. Поэтому...
+EN: I'm the only one who can make you happy. So...
+
+[EVE_END02_030]
+RU: Ты обязательно сюда вернёшься. Непременно.
+EN: You'll come back here. I'm sure of it. Absolutely.
+
+[EVE_END02_040]
+RU: Ведь реальность ещё несправедливее и мучительнее ада.
+EN: Because reality is crueler and more painful than Hell.
+
+[EVE_END02_045]
+RU: Мне не сбежать из этого ада. Снова и снова я буду сюда возвращаться.
+EN: I can't escape this Hell. Again and again, I'll find myself back here.
+
+[EVE_END02_050]
+RU: Люди могут умереть дважды.
+EN: Humans can die twice.
+
+[EVE_END02_060]
+RU: В первый раз — когда перестаёт жить, во второй — когда перестаёт существовать.
+EN: The first is when they stop living, and the second is when they cease to exist.
+
+[EVE_END02_070]
+RU: Милый... Когда больше не захочешь жить, приходи ко мне в любое время.
+EN: Darling, if you ever want to stop living, come see me anytime.
+
+[EVE_END03_000]
+RU: Что? Погоди... Ты и правда мой Милый?
+EN: Huh. Wait a second... Are you really my Darling?
+
+[EVE_END03_010]
+RU: ...Я чувствую чью-то чужую душу...
+EN: I can sense someone else's soul...
+
+[EVE_END03_020]
+RU: Я внутри я внутри я внутри я внутри я внутри я внутри. Я внутри я внутри я внутри я внутри я внутри я внутри.
+EN: I'm in I'm in I'm in I'm in I'm in I'm in. I'm in I'm in I'm in I'm in I'm in I'm in.
+
+[EVE_END03_030]
+RU: ...Ну вот. В тебя вселилась душа, которую уже не спасти...
+EN: Oh, great. You've been possessed by a soul beyond saving...
+
+[EVE_END03_040]
+RU: ...Ну и ну, милый. Такая жадность до добра не доводит...
+EN: Honestly. Darling, being too greedy is a real problem, you know...
+
+[EVE_END03_050]
+RU: Ну что с тобой поделаешь.
+EN: Oh well, I guess it can't be helped.
+
+[EVE_END03_060]
+RU: Я как следует продезинфицирую тебя своей любовью. Так что проснись.
+EN: I'll disinfect you nice and thoroughly with my love. So wake up, okay?
+
+[EVE_END04_000]
+RU: Бу-э-э-э-э-э-э...
+EN: Bleeeeeeeurgh...
+
+[EVE_END04_010]
+RU: Фух.
+EN: Phew.
+
+[EVE_END04_020]
+RU: Милый. Доброе утро начинается с тоста, знаешь?
+EN: Darling! Every good morning starts with saying cheers, you know?
+
+[EVE_END05_000]
+RU: Что?! Милый, ты шутишь?!
+EN: Huh?! You're kidding, right, Darling?!
+
+[EVE_END05_010]
+RU: ...Я-я тебя перепоила... наверное...?
+EN: D-Did I make you drink too much...?
+
+[EVE_END06_000]
+RU: Что?! Любовь моя?!
+EN: Oh! Darling?!
+
+[EVE_END06_010]
+RU: ...Я рада, что ты умираешь, но... уходить в одиночку — как-то не круто, знаешь...?
+EN: I'm glad you died for me, but going off all by yourself is kinda lame, you know?
+
+[EVE_END07_000]
+RU: Нельзя так, милый. Нельзя без спросу рыться в девичьих секретах.
+EN: No, no, Darling. You can't go digging through a maiden's secrets without asking.
+
+[EVE_END07_010]
+RU: Даже тебе я этого не прощу, милый. А раз не прощу...
+EN: I can't forgive that, Darling. Not even from you. I just can't. So...
+
+[EVE_END07_020]
+RU: Может, умрёшь разочек?
+EN: Why don't you die, just once?
+
+[EVE_200_000]
+RU: Милый, нельзя. Если ад исчезнет, тебе больше негде будет найти спасение.
+EN: You can't, Darling. If Hell disappears, there'll be no place left where you can be saved.
+
+[EVE_200_010]
+RU: Ты ведь хочешь сбежать от реальности? Жить тяжело, правда?
+EN: You want to escape from reality, don't you? Living is just too hard, isn't it?
+
+[EVE_200_020]
+RU: Люди рождаются дважды. В первый раз — чтобы существовать, во второй — чтобы жить.
+EN: Humans are born twice. The first time is to exist, but the second time is to live.
+
+[EVE_200_030]
+RU: Тогда разве недостаточно того, что твоя душа существует? Можно ведь умереть и попасть в ад, правда?
+EN: Then don't you think it's enough for your soul to simply exist? You wouldn't mind dying and falling into Hell, would you?
+
+[EVE_200_040]
+RU: Только этот ад может отвергнуть твою жизнь и принять само твоё существование.
+EN: Only this Hell can deny your life and affirm your existence alone.
+
+[EVE_200_050]
+RU: Так что, даже если ты опьянеешь и пожелаешь конца ада, этот выбор не спасёт твою душу.
+EN: So even if you get drunk and wish for Hell to end, that choice won't save your soul.
+
+[EVE_200_060]
+RU: ...Милый. Теперь я всерьёз займусь твоим падением.
+EN: I'm going to drag you down for real now, Darling.
+
+[EVE_200_070]
+RU: Бу-э-э-э-э.
+EN: Bleeeeeurgh.
+
+[EVE_200_080]
+RU: Это твоя реальность, которую я проглотила. Всё, что твоя душа забыла благодаря алкоголю.
+EN: This is your reality, the one I'd swallowed down. Everything in your soul that you'd forgotten thanks to the liquor.
+
+[EVE_200_090]
+RU: Воспоминания о реальности, которая куда-а мучительнее ада.
+EN: Memories of a reality that's waaay more painful than Hell.
+
+[EVE_200_100]
+RU: Хи-хи. Теперь ты понимаешь, зачем тебе ад?
+EN: Hee hee. Now you see why you need Hell, right?
+
+[EVE_200_110]
+RU: Твоя душа вспомнила страдания реальности.
+EN: Your soul remembered the pain of reality.
+
+[EVE_END08_000]
+RU: Ах, бедный мой милый. Всё хорошо. Всё будет хорошо. Обязательно.
+EN: Ahh. My poor Darling. It's okay. It's going to be okay. I promise, it'll be okay.
+
+[EVE_END08_010]
+RU: Жить или умереть — неважно. Я просто хочу, чтобы ты существовал.
+EN: Living, dying—none of that matters. I just want you to exist.
+
+[EVE_END08_020]
+RU: Не исчезай. Останься здесь. Не оставляй меня одну.
+EN: Don't disappear. Stay here. Don't leave me all alone.
+
+[EVE_END08_030]
+RU: Я лишь хочу, чтобы ты был рядом. Не хочу, чтобы твоя душа исчезла.
+EN: I just... want you... to be here. I don't want your soul to fade away.
+
+[EVE_END08_040]
+RU: Милый. Потому что я тебя люблю.
+EN: Darling. Because I love you.
+
+[EVE_END08_050]
+RU: Забудь реальность с адским алкоголем. Умри... и останься со мной в этом аду навсегда.
+EN: Forget all about reality with Hell's liquor. Die and stay with me in this Hell forever.
+
+[EVE_220_000_00]
+RU: Но в аду твоя душа окрепла.
+EN: But your soul has grown stronger in Hell.
+
+[EVE_220_000_01]
+RU: Ты преодолел все невзгоды и завладел всеми Ключами.
+EN: You overcame every hardship, and obtained every Key.
+
+[EVE_220_000_02]
+RU: Чего бояться душе, которая находила радость даже в аду?
+EN: What could a soul that found joy even in Hell have left to fear?
+
+[EVE_220_000]
+RU: Что? Не может быть. Почему? Твоя душа, милый, не должна была выдержать воспоминаний о реальности.
+EN: Huh. No way. Why? Your soul, Darling, should never have been able to withstand the memories of reality.
+
+[EVE_220_010]
+RU: ...Милый, ты стиснул зубы и всё вытерпел... Ты стал слишком сильным...
+EN: Darling... Gritting your teeth and toughing it out like that... You've gotten a little too strong...
+
+[EVE_220_020]
+RU: Но да, я понимаю твою боль и страдания. Даже сейчас от одной мысли о реальности тебя наверняка тошнит.
+EN: But yeah, I understand your suffering and pain. Even now, just thinking about reality must make you sick enough to throw up.
+
+[EVE_220_025]
+RU: Я в порядке.
+EN: I'm okay.
+
+[EVE_220_030]
+RU: Лжец. Тебе так больно, что без спасения в алкоголе ты не выдержишь.
+EN: Liar. It hurts so much you can't bear it without running to the bottle.
+
+[EVE_220_035]
+RU: Я держусь из последних сил.
+EN: I'm pushing myself.
+
+[EVE_220_040]
+RU: Да... так я и думала.
+EN: Yeah... I thought so.
+
+[EVE_220_050]
+RU: Я люблю тебя сильным, но не выношу смотреть, как ты себя изводишь.
+EN: I like you when you're strong, but I hate seeing you push yourself so hard.
+
+[EVE_220_060]
+RU: Поэтому...
+EN: So...
+
+[EVE_220_070]
+RU: Давай смоем адским алкоголем всё-ё, что заставила тебя выпить.
+EN: Including that stuff I just made you drink, let's wash it aaall away with Hell's liquor.
+
+[EVE_220_080]
+RU: Ну же, милый. Позволь адскому алкоголю спасти тебя.
+EN: Come on, Darling. Let Hell's liquor save you, okay?
+
+[EVE_230_000]
+RU: ...Гх... Кх...
+EN: Gh... Ngh...
+
+[EVE_230_010]
+RU: ...Бу-э... э-э...
+EN: Bleurgh... urgh...
+
+[EVE_230_020]
+RU: Э-э......
+EN: Urgh...
+
+[EVE_230_030]
+RU: Нет. Кажется, мне уже нечего выблёвывать.
+EN: No good. Looks like there's nothing left to throw up.
+
+[EVE_230_040]
+RU: ...Я не могу... тебя победить...
+EN: I can't... beat you...
+
+[EVE_230_050]
+RU: Похоже, сила демоницы — адский алкоголь — больше не может ни убить твою душу, ни спасти её.
+EN: It seems a demon's power—Hell's liquor— can no longer kill your soul, or save it.
+
+[EVE_240_000]
+RU: Милый. Твоя душа окрепла.
+EN: Darling, your soul has grown strong.
+
+[EVE_240_010]
+RU: Настолько, что может противостоять боли реальности. Настолько, что адский алкоголь уже не способен опьянить тебя до смерти.
+EN: Strong enough to resist the pain of reality. So strong that Hell's liquor can't get you drunk enough to die.
+
+[EVE_240_020]
+RU: Теперь ты можешь жить дальше, даже без такой, как я.
+EN: You can go on living now, even without someone like me.
+
+[EVE_240_030]
+RU: Нет. Без такой, как я, ты сможешь жить более здоровой жизнью.
+EN: No. Without someone like me around, you can live a healthier life.
+
+[EVE_240_040]
+RU: ...
+EN: ...
+
+[EVE_240_050]
+RU: Твоя судьба принадлежит тебе. Ведь демоны уважают свободу воли людей.
+EN: Your fate belongs to you. Demons respect the free will of humans.
+
+[EVE_240_060]
+RU: Пандемониум. Наш ад.
+EN: Pandemonium. Our Hell.
+
+[EVE_240_070]
+RU: Конец нашей истории... наша судьба... Раз уж мы здесь, почему бы не выбрать её рюмкой?
+EN: The end of our story—our fate— why not decide it by choosing a glass?
+
+[EVE_240_080]
+RU: Ты действительно уверен в этом выборе?
+EN: Are you really sure about that choice?
+
+[EVE_END09_000]
+RU: Милый. Знаешь, я...
+EN: Darling, you know, I...
+
+[EVE_END09_010]
+RU: Мне хотелось верить, что только я могу тебя спасти.
+EN: I wanted to believe that I was the only one who could save you.
+
+[EVE_END10_000]
+RU: Почему?
+EN: Why?
+
+[EVE_END10_001]
+RU: Ты уже знаешь.
+EN: You already know.
+
+[EVE_END10_002]
+RU: Что, пока вы чокаетесь бокалами, твоя душа действительно здесь.
+EN: That while you share a toast, your soul is surely here.
+
+[EVE_END10_003]
+RU: Пусть даже это ад, а твой собеседник — демоница.
+EN: Even if this is Hell, and the one before you a demon.
+
+[EVE_END10_004]
+RU: Ты существуешь в этом мире.
+EN: You exist in this world.
+
+[EVE_END10_010]
+RU: Ну что, поднимем бокалы?
+EN: Well then, shall we say cheers?
+
+[EVE_CHALLENGE_000_000]
+RU: Милый. Давай насладимся нашим адом на двоих, как следует?
+EN: Hey, Darling. Let's enjoy every last bit of pleasure in our Hell for two, shall we?
+
+[EVE_CHALLENGE_000_010]
+RU: ...Мы вечны. Я буду с тобой, пока ты не насытишься, милый.
+EN: We are eternal. I'll go as many rounds as it takes to satisfy you, Darling.
+
+[EVE_CHALLENGE_100_000]
+RU: А-ха-ха. Поздравляю, милый. Кажется, мы немного перестарались с весельем.
+EN: Ahaha. Congratulations, Darling. Looks like we had a little too much fun.
+
+[EVE_CHALLENGE_100_010]
+RU: ...Даже адский алкоголь наконец закончился.
+EN: Even Hell's liquor has finally run dry.
+
+[EVE_CHALLENGE_100_020]
+RU: ...Тебе понравился наш ад...?
+EN: Did you enjoy our Hell?
+
+[EVE_DEMO_END_000]
+RU: Люби меня... до последней капли.
+EN: Love me down to the last drop.
+
+
+================================================================================
+4. БОЙ: ТОСТЫ, ВЫБОР РЮМОК, ТРЮКИ И РЕАКЦИИ
+================================================================================
+[Таблица: DA_LocalizeTextData_Battle; записей: 235]
+Всё, что Фам говорит во время поединков: подначки, тосты, комментарии к напиткам, трюкам и финалу.
+
+[BATTLE_BOTTLE_PHASE000_000]
+RU: Русская рулетка на адском алкоголе.
+EN: Russian roulette, with Hell's liquor.
+
+[BATTLE_BOTTLE_PHASE000_010]
+RU: Милый. Тебе такое не по вкусу?
+EN: Darling, not a fan of this sort of thing?
+
+[BATTLE_BOTTLE_PHASE000_020]
+RU: От какого напитка хочется скончаться?
+EN: So, which one do you want to finish you off?
+
+[BATTLE_BOTTLE_PHASE000_030]
+RU: Понравится ли тебе...
+EN: Think you'll like it?
+
+[BATTLE_BOTTLE_PHASE000_040]
+RU: Как тебе такое сочетание?
+EN: How about a combo like this?
+
+[BATTLE_BOTTLE_PHASE000_100]
+RU: Ну же, давай играть до смерти!
+EN: Come on, let's play till we die!
+
+[BATTLE_BOTTLE_PHASE000_110]
+RU: Что тебе больше по вкусу, милый?
+EN: Which one's to your taste, Darling?
+
+[BATTLE_BOTTLE_PHASE000_120]
+RU: Хочу, чтобы ты ещё распробовал ад.
+EN: I want you to savor even more of Hell.
+
+[BATTLE_BOTTLE_PHASE000_130]
+RU: Тебе хватает моей любви?
+EN: Are you getting enough of my love?
+
+[BATTLE_BOTTLE_PHASE000_140]
+RU: Хи-хи, давай ещё больше распустимся!
+EN: Hee hee. Let's get even wilder!
+
+[BATTLE_BOTTLE_PHASE000_200]
+RU: На этот раз ты ведь умрёшь ради меня?
+EN: This time, you'll die for me, won't you?
+
+[BATTLE_BOTTLE_PHASE000_210]
+RU: Примешь всю мою любовь?
+EN: Take all my love, okay?
+
+[BATTLE_BOTTLE_PHASE000_220]
+RU: На этот раз я уж точно дам тебе скончаться.
+EN: This time, I'll finish you off.
+
+[BATTLE_BOTTLE_PHASE000_230]
+RU: Выпьешь мою любовь до дна?
+EN: Drink up all my love, okay?
+
+[BATTLE_BOTTLE_PHASE000_240]
+RU: Давай пить вместе вечно?
+EN: Shall we keep toasting together forever?
+
+[BATTLE_BOTTLE_PHASE000_400]
+RU: Rim de Lacent!
+EN: Rim de Lacent!
+
+[BATTLE_BOTTLE_PHASE000_410]
+RU: Бу-э-э, зачокаемся до смерти!
+EN: Bleeeurgh! A toast to the death!
+
+[BATTLE_BOTTLE_PHASE000_420]
+RU: Советую всё!
+EN: They're all to die for!
+
+[BATTLE_BOTTLE_PHASE000_430]
+RU: Где же выигрышная-я?
+EN: Which one's the winner?
+
+[BATTLE_BOTTLE_PHASE000_440]
+RU: Ну что, выпьем!
+EN: Let's say cheers!
+
+[BATTLE_BOTTLE_PHASE000_450]
+RU: Выбирай ад по вкусу!
+EN: Pick your favorite Hell!
+
+[BATTLE_BOTTLE_PHASE000_460]
+RU: Смелее, попробуй скончаться-а!
+EN: Be brave! Let's go out with a bang!
+
+[BATTLE_BOTTLE_PHASE000_470]
+RU: Ну же, пей.
+EN: Go on, drink up.
+
+[BATTLE_BOTTLE_PHASE000_480]
+RU: Та-да-ам!
+EN: Ta-daaa!
+
+[BATTLE_BOTTLE_PHASE000_490]
+RU: Готов опьянеть?
+EN: Ready to get drunk?
+
+[BATTLE_BOTTLE_PHASE010_000]
+RU: Пусть от адского алкоголя тебе станет до смерти хорошо, ладно?
+EN: Let Hell's liquor make you feel good enough to die, okay?
+
+[BATTLE_BOTTLE_PHASE010_010]
+RU: Любишь поострее, правда?
+EN: You like a thrill, don't you?
+
+[BATTLE_BOTTLE_PHASE010_020]
+RU: Вот с этим я хочу с тобой заняться, милый.
+EN: I want to do it with this one, Darling.
+
+[BATTLE_BOTTLE_PHASE020_000]
+RU: Что же выбра-ать?
+EN: Hmm, which one shall I pick?
+
+[BATTLE_BOTTLE_PHASE020_010]
+RU: Волнуешься? Возбуждён?
+EN: Ooh, feeling tingly? Heart racing?
+
+[BATTLE_BOTTLE_PHASE020_020]
+RU: Хи-хи. Эта специальная
+EN: Hee hee. I saved this one just for you.
+
+[BATTLE_BOTTLE_PHASE020_030]
+RU: Чутьё тоже важно, зна-аешь?
+EN: Sometimes you just have to feel it!
+
+[BATTLE_BOTTLE_PHASE030_000]
+RU: Самба-румба-Рио-де-Жанейро!
+EN: Samba, rumba, Rio de Janeiro!
+
+[BATTLE_BOTTLE_PHASE030_010]
+RU: Пьём-пьём-пьём-пьё-ём!
+EN: Drink, drink, drink, driiink!
+
+[BATTLE_BOTTLE_PHASE030_020]
+RU: Эй-эй-эй-эй!
+EN: Whoo whoo whoo whoo!
+
+[BATTLE_BOTTLE_PHASE030_030]
+RU: Что же выпадет, что же выпадет!
+EN: What will it be? What will it be?!
+
+[BATTLE_BOTTLE_PHASE040_000]
+RU: Выбирай.
+EN: Choose.
+
+[BATTLE_BOTTLE_PHASE040_010]
+RU: Самый отборный ад.
+EN: The finest Hell there is.
+
+[BATTLE_BOTTLE_PHASE040_020]
+RU: От какого хочешь умереть?
+EN: Which one do you want to die from?
+
+[BATTLE_BOTTLE_PHASE040_030]
+RU: Русская рулетка.
+EN: Russian roulette.
+
+[BATTLE_BOTTLE_PHASE040_040]
+RU: Скорей, скорей, скорей.
+EN: Hurry, hurry, hurry.
+
+[BATTLE_BOTTLE_PHASE040_100]
+RU: Ещё. Ещё. Больше ада для тебя.
+EN: More! More! More Hell for you!
+
+[BATTLE_BOTTLE_PHASE040_110]
+RU: Тебе нужен ад, милый.
+EN: What you need is Hell, Darling.
+
+[BATTLE_BOTTLE_PHASE040_120]
+RU: Всё будет хорошо... обязательно
+EN: It'll be okay. I promise, it'll be okay.
+
+[BATTLE_BOTTLE_PHASE040_130]
+RU: Я заставлю тебя забыть реальность.
+EN: I'll make you forget reality.
+
+[BATTLE_BOTTLE_PHASE040_140]
+RU: Давай станем счастливыми?
+EN: Let's be happy, okay?
+
+[BATTLE_B-CANCEL_PHASE000_000]
+RU: Хи-хи-хи.
+EN: Hee hee.
+
+[BATTLE_B-CANCEL_PHASE000_010]
+RU: Ну ла-адно
+EN: Fine by me.
+
+[BATTLE_B-CANCEL_PHASE000_020]
+RU: А это?
+EN: This one?
+
+[BATTLE_B-CANCEL_PHASE000_030]
+RU: Ну как?
+EN: Well?
+
+[BATTLE_B-CANCEL_PHASE020_000]
+RU: Ага-ага.
+EN: Okie-dokie.
+
+[BATTLE_B-CANCEL_PHASE020_010]
+RU: Хм-м?
+EN: Oh?
+
+[BATTLE_B-CANCEL_PHASE020_020]
+RU: Убегаешь?
+EN: Running away?
+
+[BATTLE_B-CANCEL_PHASE020_030]
+RU: Давай уже пить!
+EN: Come on, let's drink already!
+
+[BATTLE_B-CANCEL_PHASE040_000]
+RU: Слабачок.
+EN: You little wimp.
+
+[BATTLE_B-CANCEL_PHASE040_010]
+RU: Судьбу не изменить.
+EN: You can't change fate.
+
+[BATTLE_B-CANCEL_PHASE040_020]
+RU: Ты мой, милый.
+EN: You're mine, Darling.
+
+[BATTLE_B-CANCEL_PHASE040_030]
+RU: Хи-хи-хи-хи-хи.
+EN: Heh heh heh heh.
+
+[BATTLE_B-CANCEL_PHASE040_040]
+RU: Не сбежишь.
+EN: You'll never get away.
+
+[BATTLE_B-CANCEL_PHASE040_050]
+RU: Что ни выбери, всё равно ад.
+EN: Whatever you pick, you're still in Hell.
+
+[BATTLE_B-CONFIRM_PHASE000_000]
+RU: Хи-хи.
+EN: Hee hee.
+
+[BATTLE_B-CONFIRM_PHASE000_010]
+RU: Повеселимся.
+EN: Let's have some fun.
+
+[BATTLE_B-CONFIRM_PHASE000_020]
+RU: Отлично!
+EN: Nice!
+
+[BATTLE_B-CONFIRM_PHASE000_030]
+RU: Окей!
+EN: Okay!
+
+[BATTLE_B-CONFIRM_PHASE020_000]
+RU: Есть!
+EN: All right!
+
+[BATTLE_B-CONFIRM_PHASE020_010]
+RU: Поехали!
+EN: Here we go!
+
+[BATTLE_B-CONFIRM_PHASE020_020]
+RU: Пьём!
+EN: Let's drink!
+
+[BATTLE_B-CONFIRM_PHASE020_030]
+RU: Ура!
+EN: Yay!
+
+[BATTLE_B-CONFIRM_PHASE040_000]
+RU: Утонем вместе.
+EN: Let's drown together.
+
+[BATTLE_B-CONFIRM_PHASE040_010]
+RU: Поняла.
+EN: Got it.
+
+[BATTLE_B-CONFIRM_PHASE040_020]
+RU: Это ведь твой выбор, милый.
+EN: It's your choice, Darling.
+
+[BATTLE_B-CONFIRM_PHASE040_030]
+RU: Решено.
+EN: Done deal.
+
+[BATTLE_B-CONFIRM_PHASE040_040]
+RU: Не пожалеешь?
+EN: No regrets?
+
+[BATTLE_B-CONFIRM_PHASE040_050]
+RU: Вкусного ада.
+EN: Here's to a tasty Hell.
+
+[BATTLE_B-CHOICE_PHASE000_000]
+RU: Хи-хи. Вот и первая рюмка.
+EN: Hee hee, the first drink of the round.
+
+[BATTLE_B-CHOICE_PHASE000_010]
+RU: Давай, милый, ты выбираешь первым, хорошо?
+EN: Go on, Darling, you can pick first.
+
+[BATTLE_B-CHOICE_PHASE000_020]
+RU: Милый, выбирай.
+EN: Choose, Darling.
+
+[BATTLE_B-CHOICE_PHASE000_030]
+RU: Сделаем эту ночь острой, ладно?
+EN: Let's make it an exciting night.
+
+[BATTLE_B-CHOICE_PHASE000_040]
+RU: Давай сделаем хорошо друг другу?
+EN: Let's make each other feel good, okay?
+
+[BATTLE_B-CHOICE_PHASE000_050]
+RU: Демоны чтят свободу воли.
+EN: Demons respect free will, you know.
+
+[BATTLE_CHEERS_PHASE000_000]
+RU: Выпьем.
+EN: Cheers.
+
+[BATTLE_CHEERS_PHASE000_010]
+RU: За любовь и судьбу.
+EN: To love and fate.
+
+[BATTLE_CHEERS_PHASE000_020]
+RU: За тебя и меня, милый.
+EN: To you and me, Darling.
+
+[BATTLE_CHEERS_PHASE000_030]
+RU: Напои меня как следует.
+EN: Get me good and drunk, okay?
+
+[BATTLE_CHEERS_PHASE000_040]
+RU: Пей или умри.
+EN: Drink, or die.
+
+[BATTLE_CHEERS_PHASE020_000]
+RU: Вы-ыпьем!
+EN: Cheeers!
+
+[BATTLE_CHEERS_PHASE020_010]
+RU: Аж сердце колотится!
+EN: My heart's racing!
+
+[BATTLE_CHEERS_PHASE020_020]
+RU: За любовь и судьбу!
+EN: To love and fate!
+
+[BATTLE_CHEERS_PHASE020_030]
+RU: Давай растаем!
+EN: Let's melt away!
+
+[BATTLE_CHEERS_PHASE020_040]
+RU: Ура-а-а!
+EN: Yaaay!
+
+[BATTLE_CHEERS_PHASE020_050]
+RU: Эй-эй!
+EN: Whoo whoo!
+
+[BATTLE_CHEERS_PHASE040_000]
+RU: Пьё-ё-ё-ём!!
+EN: Let's driiink!
+
+[BATTLE_CHEERS_PHASE040_010]
+RU: Аж сердце колотится!!
+EN: My heart's racing!
+
+[BATTLE_CHEERS_PHASE040_020]
+RU: За любовь и судьбу!!
+EN: To love and fate!
+
+[BATTLE_CHEERS_PHASE040_030]
+RU: За твою смерть, милый!!
+EN: To your death, Darling!
+
+[BATTLE_CHEERS_PHASE040_040]
+RU: А-ха-ха-ха-ха!!
+EN: Ahahaha!
+
+[BATTLE_CHEERS_PHASE040_050]
+RU: За нашу вечность!!
+EN: To our eternity!
+
+[BATTLE_CHEERS_PHASE999_000]
+RU: За твоё счастье, милый.
+EN: To your happiness, Darling.
+
+[BATTLE_D-LOW_PHASE000_000]
+RU: Мм?
+EN: Hmm?
+
+[BATTLE_D-LOW_PHASE000_010]
+RU: Хм-м.
+EN: Hmm.
+
+[BATTLE_D-LOW_PHASE000_020]
+RU: У-у-у.
+EN: Meh.
+
+[BATTLE_D-LOW_PHASE000_030]
+RU: А-а.
+EN: Aww.
+
+[BATTLE_D-LOW_PHASE040_000]
+RU: А-а?
+EN: Huh?
+
+[BATTLE_D-LOW_PHASE040_010]
+RU: М-м?
+EN: Mm?
+
+[BATTLE_D-LOW_PHASE040_020]
+RU: Вода-а?
+EN: Just water?
+
+[BATTLE_D-LOW_PHASE040_030]
+RU: Так себе-е.
+EN: So lame.
+
+[BATTLE_D-HIGH_PHASE000_000]
+RU: Мм!
+EN: Mmm!
+
+[BATTLE_D-HIGH_PHASE000_010]
+RU: Пробира-ает!
+EN: That hits the spot!
+
+[BATTLE_D-HIGH_PHASE000_020]
+RU: Хорошо пошла!
+EN: Ooh, that burns so good!
+
+[BATTLE_D-HIGH_PHASE000_030]
+RU: Вот оно-о!
+EN: That's the stuff!
+
+[BATTLE_D-HIGH_PHASE000_040]
+RU: Заводи-ит!
+EN: I'm getting all worked up!
+
+[BATTLE_D-HIGH_PHASE040_000]
+RU: Вива, алкоголь!!
+EN: Viva liquor!
+
+[BATTLE_D-HIGH_PHASE040_010]
+RU: А-ха-ха-а!!
+EN: Ahaha!
+
+[BATTLE_D-HIGH_PHASE040_020]
+RU: Ха-ха-ха-ха!!
+EN: Hahaha!
+
+[BATTLE_D-HIGH_PHASE040_030]
+RU: Спасе-ение!!
+EN: Oh, I needed that!
+
+[BATTLE_D-HIGH_PHASE040_040]
+RU: Пошло-пошло-о!!
+EN: It's kicking in!
+
+[BATTLE_D-HIGH_PHASE040_050]
+RU: Душа трепе-ещет!!
+EN: My soul's quivering!
+
+[BATTLE_D-TRICK_PHASE000_000]
+RU: Хи-хи. Напился и что-то придумал?
+EN: Hee hee. Did the drink give you an idea?
+
+[BATTLE_D-TRICK_PHASE000_010]
+RU: Любое извращение тебе прощу.
+EN: I'll let you play any way you like.
+
+[BATTLE_D-TRICK_PHASE000_020]
+RU: Можешь всё свалить на алкоголь, ладно?
+EN: Feel free to blame it on the drink.
+
+[BATTLE_D-TRICK_PHASE000_030]
+RU: Я приму всё-ё.
+EN: I'll take it all. Every last bit.
+
+[BATTLE_D-TRICK_PHASE020_000]
+RU: Делай что хочешь, милый!
+EN: Do whatever you like, Darling!
+
+[BATTLE_D-TRICK_PHASE020_010]
+RU: Хочу, чтобы ты обрушил на меня своё эго, милый!
+EN: Hit me with all you got, Darling!
+
+[BATTLE_D-TRICK_PHASE020_020]
+RU: Вперёд-вперёд, погнали!
+EN: Go, go, let's go!
+
+[BATTLE_D-TRICK_PHASE020_030]
+RU: Обожа-аю всё порочное.
+EN: I just looove being bad.
+
+[BATTLE_D-TRICK_PHASE040_000]
+RU: Хи-хи. А-ха-ха-ха-ха.
+EN: Hee hee. Ahahaha.
+
+[BATTLE_D-TRICK_PHASE040_010]
+RU: От судьбы не убежишь.
+EN: You can't fight fate.
+
+[BATTLE_D-TRICK_PHASE040_020]
+RU: Любой грех тебе прощу.
+EN: I'll forgive any sin.
+
+[BATTLE_D-TRICK_PHASE040_030]
+RU: Демоница примет любую душу.
+EN: Demons accept every soul, you know.
+
+[BATTLE_F-TRICK_FIRST_000]
+RU: Хе-хе. Чтобы не заскучать, не сделать ли нам игру повеселее?
+EN: Ehehe. Why don't we make the game a bit more fun, so you don't get bored?
+
+[BATTLE_F-TRICK_DOUBLE_000]
+RU: Любишь покрепче, правда?
+EN: You like it strong, don't you?
+
+[BATTLE_F-TRICK_DOUBLE_010]
+RU: Повеселимся вдвойне!
+EN: Let's have twice the fun!
+
+[BATTLE_F-TRICK_CHASER_000]
+RU: Вот этого ты и хотел, да?
+EN: This is what you wanted, isn't it?
+
+[BATTLE_F-TRICK_CHASER_010]
+RU: Во-ди-чка-а!
+EN: W-a-t-e-r!
+
+[BATTLE_F-TRICK_SPIRYTUS_000]
+RU: Любишь поострее, правда?
+EN: You like a thrill, don't you?
+
+[BATTLE_F-TRICK_SPIRYTUS_010]
+RU: Откройся, ад!
+EN: Open the gates of Hell!
+
+[BATTLE_F-TRICK_SEVEN_000]
+RU: Любишь всё порочное, правда?
+EN: You like being bad, don't you?
+
+[BATTLE_F-TRICK_SEVEN_010]
+RU: Элохим, Эссаим!
+EN: Eloim, Essaim!
+
+[BATTLE_F-TRICK_ASTARQUIL_000]
+RU: Распробуй меня как следует!
+EN: Savor every drop of me!
+
+[BATTLE_F-TRICK_ASTARQUIL_010]
+RU: Давай сделаем друг другу хорошо?
+EN: Let's make each other feel even better, okay?
+
+[BATTLE_F-TRICK_CHAOS_000]
+RU: Устрою тебе полный хаос!
+EN: I'll wreck you!
+
+[BATTLE_F-TRICK_CHAOS_010]
+RU: Разнообразие тоже важно, разве нет?
+EN: Can't let things get stale, right?
+
+[BATTLE_F-TRICK_SUDDENDEATH_000]
+RU: Жить или умереть? Выпить и умереть!
+EN: Do or die? Drink and die!
+
+[BATTLE_F-TRICK_SUDDENDEATH_010]
+RU: Пей так, как в последний раз. Можно и умереть!
+EN: Drink like your life depends on it. Dying's allowed, too!
+
+[BATTLE_F-TRICK_FOG_000]
+RU: Расслабимся ещё?
+EN: Let's float a little higher, okay?
+
+[BATTLE_F-TRICK_FOG_010]
+RU: Туман в голове лечим хмелем!
+EN: Brain fog? Just drink it away!
+
+[BATTLE_F-TRICK_ARMAGEDDON_000]
+RU: Последняя битва рая и ада!!
+EN: The final war between Heaven and Hell!
+
+[BATTLE_F-TRICK_ARMAGEDDON_010]
+RU: Пан или пропал!!
+EN: It's all or nothing!
+
+[BATTLE_F-TRICK_LIMIT_000]
+RU: Любишь, когда тебя связывают, правда?
+EN: You like being tied down, don't you?
+
+[BATTLE_F-TRICK_LIMIT_010]
+RU: Дашь мне связать тебя?
+EN: Let me tie you down, okay?
+
+[BATTLE_F-TRICK_DECREE_000]
+RU: Я и есть закон!
+EN: I make the rules here!
+
+[BATTLE_F-TRICK_DECREE_010]
+RU: Тебе, похоже, недостаточно выпивки-и?
+EN: You haven't had enough to drink, have you?
+
+[BATTLE_F-TRICK_LAST_000]
+RU: Последний тост!
+EN: One last toast!
+
+[BATTLE_F-TRICK_LAST_010]
+RU: Смакуй!
+EN: Savor it as you drink!
+
+[BATTLE_F-TRICK_TRIPLE_000]
+RU: Любишь покрепче, правда?!
+EN: You like it strong, don't you?!
+
+[BATTLE_F-TRICK_TRIPLE_010]
+RU: Повеселимся втрое!
+EN: Let's have three times the fun!
+
+[BATTLE_F-TRICK_HANGOVER_000]
+RU: Похмелье — приправа к счастью!
+EN: A hangover is the spice of happiness!
+
+[BATTLE_F-TRICK_HANGOVER_010]
+RU: Нет испытаний, которых не пройти!
+EN: There's no trial you can't overcome!
+
+[BATTLE_F-TRICK_BLIND_000]
+RU: Когда ничего не видно, сердце так и колотится.
+EN: Not being able to see makes it so much more thrilling.
+
+[BATTLE_F-TRICK_BLIND_010]
+RU: Наслаждайся с завязанными глазами.
+EN: Have fun with the blindfold on.
+
+[BATTLE_F-TRICK_BLESS_000]
+RU: Доброй тебе смерти, милый.
+EN: A healthy death to you, Darling.
+
+[BATTLE_F-TRICK_BLESS_010]
+RU: Прими молитву богини.
+EN: A goddess's prayer, just for you.
+
+[BATTLE_F-TRICK_NG_000]
+RU: Не-ет. Нет-нет. Не прощу.
+EN: No, no, no. I won't allow that.
+
+[BATTLE_F-TRICK_NG_010]
+RU: Шалить нельзя, понял?
+EN: No misbehaving, okay?
+
+[BATTLE_F-TRICK_TAX_000]
+RU: Предательство имеет цену.
+EN: Betrayal has its price.
+
+[BATTLE_F-TRICK_TAX_010]
+RU: Даже в аду всё решают деньги.
+EN: Even in Hell, money talks.
+
+[BATTLE_F-TRICK_COMBO_000]
+RU: Покажу тебе, на что способна демоница всерьёз!
+EN: I'll show you what a demon can really do!
+
+[BATTLE_F-TRICK_COMBO_010]
+RU: Вот оно, адское гостеприимство!
+EN: Here's a taste of Hell's hospitality!
+
+[BATTLE_F-TRICK_COMBO_020]
+RU: Милый, давай пожадничаем!
+EN: Let's get greedy, Darling!
+
+[BATTLE_F-TRICK_COMBO_030]
+RU: Давай встряхнём ещё сильнее!
+EN: Let's shake things even harder!
+
+[BATTLE_F-TRICK_COMBO_040]
+RU: Я тебя как следует помучаю!
+EN: I'll torment you good and hard!
+
+[BATTLE_F-TRICK_COMBO_050]
+RU: Всё веселье ещё впереди!
+EN: The fun's just getting started!
+
+[BATTLE_F-TRICK_COMBO_060]
+RU: Тебе ещё рано скончаться!
+EN: Don't you dare finish yet!
+
+[BATTLE_F-TRICK_COMBO_070]
+RU: Я сделаю это ещё жёстче!
+EN: I'll make it even rougher!
+
+[BATTLE_F-TRICK_COMBO_080]
+RU: Сделаем эту ночь незабываемой!
+EN: Let's make it a night we'll never forget!
+
+[BATTLE_F-TRICK_COMBO_090]
+RU: Давай растаем вместе!
+EN: Let's melt away together!
+
+[BATTLE_WIN_PHASE000_000]
+RU: Бу-э-э-э-э...
+EN: Bleeeurgh...
+
+[BATTLE_WIN_PHASE000_010]
+RU: Уэ-э-э-э...
+EN: Uuurgh...
+
+[BATTLE_WIN_PHASE000_020]
+RU: Гу-э-э-э...
+EN: Hueeergh...
+
+[BATTLE_WIN_PHASE010_000]
+RU: Ух...!!
+EN: Hurk!
+
+[BATTLE_WIN_PHASE010_010]
+RU: Не могу...!!
+EN: Too much!
+
+[BATTLE_WIN_PHASE010_020]
+RU: Уэ...!!
+EN: Urp!
+
+[BATTLE_WIN_PHASE010_030]
+RU: Сдаюсь...
+EN: I give up...
+
+[BATTLE_WIN_PHASE010_040]
+RU: Гх-х...!!
+EN: Nnngh!
+
+[BATTLE_WIN_PHASE040_000]
+RU: А-а-ай...!!
+EN: Aaaagh!
+
+[BATTLE_WIN_PHASE040_010]
+RU: Нет...!!
+EN: No!
+
+[BATTLE_TRICK_CHECK_000]
+RU: Горит.
+EN: Burn.
+
+[BATTLE_TRICK_CHECK_010]
+RU: Хорошо горит, правда?
+EN: Burns nicely, doesn't it?
+
+[BATTLE_TRICK_CHECK_020]
+RU: ПОЖАР
+EN: FIRE.
+
+[BATTLE_TRICK_CHECK_030]
+RU: Бум!
+EN: BOMB!
+
+[BATTLE_TRICK_TWOHAND_000]
+RU: Жадина.
+EN: Someone's greedy.
+
+[BATTLE_TRICK_TWOHAND_010]
+RU: Люби меня обеими руками.
+EN: Love me with both hands.
+
+[BATTLE_TRICK_TWOHAND_020]
+RU: Не сдерживайся...
+EN: Don't hold back...
+
+[BATTLE_TRICK_TWOHAND_030]
+RU: Требуй больше.
+EN: Crave more. Lots more.
+
+[BATTLE_TRICK_COOLDOWN_000]
+RU: Полегчало?
+EN: Feeling better now?
+
+[BATTLE_TRICK_COOLDOWN_010]
+RU: Много вышло.
+EN: Look how much came out.
+
+[BATTLE_TRICK_COOLDOWN_020]
+RU: Взбодрился.
+EN: You've perked right back up.
+
+[BATTLE_TRICK_COOLDOWN_030]
+RU: Ты ведь ещё можешь, да?
+EN: You can go again, can't you?
+
+[BATTLE_TRICK_BREAKTHROUGH_000]
+RU: Люблю погрубее.
+EN: I like it rough.
+
+[BATTLE_TRICK_BREAKTHROUGH_010]
+RU: Ещё сильнее.
+EN: Do it harder.
+
+[BATTLE_TRICK_BREAKTHROUGH_020]
+RU: Не щади меня.
+EN: Don't go easy on me.
+
+[BATTLE_TRICK_BREAKTHROUGH_030]
+RU: Растерзай меня.
+EN: Wreck me.
+
+[BATTLE_TRICK_DEMONBLESSING_000]
+RU: Испорти меня ещё сильнее.
+EN: Ruin me even more.
+
+[BATTLE_TRICK_DEMONBLESSING_010]
+RU: Пади ещё ниже.
+EN: Go on, fall deeper.
+
+[BATTLE_TRICK_DEMONBLESSING_020]
+RU: Хи-хи. Плохой мальчик.
+EN: Hee hee. Naughty, naughty!
+
+[BATTLE_TRICK_DEMONBLESSING_030]
+RU: Назад дороги нет.
+EN: There's no going back now.
+
+[BATTLE_TRICK_HEAVENHELL_000]
+RU: Как Бог велит?
+EN: Leaving it up to the gods?
+
+[BATTLE_TRICK_HEAVENHELL_010]
+RU: Молитва дошла?
+EN: Did your prayer get through?
+
+[BATTLE_TRICK_HEAVENHELL_020]
+RU: Кощунствовать так приятно, да?
+EN: Blasphemy feels good, doesn't it?
+
+[BATTLE_TRICK_HEAVENHELL_030]
+RU: Бога так легко провести.
+EN: The gods are such pushovers.
+
+[BATTLE_TRICK_MADNESSBELL_000]
+RU: Кажется, я схожу с ума...
+EN: I'm starting to feel strange...
+
+[BATTLE_TRICK_MADNESSBELL_010]
+RU: Крышу срывает...
+EN: I might come undone...
+
+[BATTLE_TRICK_MADNESSBELL_020]
+RU: Голова плавится...
+EN: My head's melting...
+
+[BATTLE_TRICK_MADNESSBELL_030]
+RU: Голова совсем дуреет...
+EN: My brain's turning to mush...
+
+[BATTLE_TRICK_PUKEYKISS_000]
+RU: ...Милый...?
+EN: Darling...?
+
+[BATTLE_TRICK_PUKEYKISS_001]
+RU: ...Э...?! Пого... стой... поцелуй...?!
+EN: Huh?! W-Wait... a kiss?!
+
+[BATTLE_TRICK_PUKEYKISS_010]
+RU: ...Тошнит...?
+EN: Feeling sick...?
+
+[BATTLE_TRICK_PUKEYKISS_011]
+RU: ...Ой...?! Пого... стой... сюда...?!
+EN: Wha?! W-Wait, over here?!
+
+[BATTLE_TRICK_PUKEYKISS_020]
+RU: ...Милый...?
+EN: Darling...?
+
+[BATTLE_TRICK_PUKEYKISS_021]
+RU: ...Э...?! Стой... глазища... страшные же...?!
+EN: Huh?! W-Wait, your eyes... You're scaring me!
+
+[BATTLE_TRICK_PUKEYKISS_030]
+RU: ...Ты всё...?
+EN: About to... finish?
+
+[BATTLE_TRICK_PUKEYKISS_031]
+RU: ...Что? Э... там... нельзя...?!
+EN: What? Huh... not there... no!
+
+[BATTLE_TRICK_RESETSHOT_000]
+RU: Идея пришла?
+EN: Any bright ideas pop out?
+
+[BATTLE_TRICK_RESETSHOT_010]
+RU: Вставило?
+EN: Did that do the trick?
+
+[BATTLE_TRICK_RESETSHOT_020]
+RU: Попала в точку?
+EN: Did you hit a good one?
+
+[BATTLE_TRICK_RESETSHOT_030]
+RU: Снесло?
+EN: Blew your mind?
+
+[BATTLE_TRICK_DOPING_000]
+RU: Много вошло?
+EN: Did it all go in?
+
+[BATTLE_TRICK_DOPING_010]
+RU: Опять ковыряешься?
+EN: Playing with it again?
+
+[BATTLE_TRICK_DOPING_020]
+RU: Тело запомнило?
+EN: Your body remembers it now, doesn't it?
+
+[BATTLE_TRICK_DOPING_030]
+RU: Инфернальный тюнинг.
+EN: Talk about a demonic makeover.
+
+[BATTLE_DRAW_000]
+RU: ...Невнятная какая-то вышла развязка, милый... ...Давай переиграем, с самого начала...
+EN: Well, that was an anticlimactic way to finish, Darling... Shall we go again?
+
+[BATTLE_DRAW_010]
+RU: ...Хи-хи. Дружеская ничья, да... ...Ты ведь поиграешь со мной ещё разок, правда...?
+EN: Hee hee. A draw... how friendly of us. You'll play with me one more time, won't you?
+
+[BATTLE_DRAW_020]
+RU: ...После такого финала облегчения не наступит, правда... ...В этот раз я уж точно дам тебе скончаться, милый...
+EN: An ending like this leaves us both unsatisfied... Next time, I promise I'll make you finish.
+
+[BATTLE_DRAW_030]
+RU: ...Ничья...? ...Ещё раз. Теперь уж решим всё по-настоящему, ладно...?
+EN: A draw...? One more time. This time, we settle it for real.
+
+[BATTLE_DRAW_040]
+RU: ...Нет. Нет-нет-нет-нет... ...Сыграем ещё раз, любовь моя...
+EN: No. No, no, no, no... We're going again, Darling...
+
+
+================================================================================
+5. ПРОШЛОЕ ФАМ
+================================================================================
+[Таблица: DA_LocalizeTextData_Past; записей: 26]
+Монологи Фам о людях, вере, богине плодородия и демонице алкоголя.
+
+[PAST_000_000]
+RU: Люди несчастны.
+EN: Humans are miserable.
+
+[PAST_000_010]
+RU: Несправедливое начало, несправедливые муки, несправедливый конец. Такова их реальность.
+EN: They are born into injustice, suffer injustice, and meet an unjust end. That is their reality.
+
+[PAST_000_020]
+RU: Даже восстав против реальности, они гниют в отчаянии и забвении. В конце концов проклинают её и ищут спасения у демоницы. Даже если за миг утешения придётся отдать душу.
+EN: Even when they fight reality, they rot in despair and oblivion. In the end, they curse it and seek salvation from a demon. Even if a moment's solace costs them their souls.
+
+[PAST_000_030]
+RU: ...Выбери жизнь? ...Возмездие за грех — смерть? ...Противостой дьяволу?
+EN: —Choose life? —The wages of sin is death? —Resist the devil?
+
+[PAST_000_040]
+RU: Праведность проповедуют. Но есть души, которых праведностью не спасти.
+EN: Righteousness is preached. But there are souls that righteousness cannot save.
+
+[PAST_000_050]
+RU: Люди рождаются дважды. В первый раз — чтобы существовать, во второй — чтобы жить.
+EN: Humans are born twice. The first time is to exist, but the second time is to live.
+
+[PAST_000_060]
+RU: Тогда разве недостаточно просто существовать? Даже отвергнув праведную жизнь и окунувшись в ад.
+EN: Then is simply existing not enough? Even if it means rejecting a righteous life and falling into Hell.
+
+[PAST_000_070]
+RU: Я демоница. Но есть души, которые могу спасти только я.
+EN: I am a demon. But there are souls that only I can save.
+
+[PAST_000_080]
+RU: Правда ведь, милый?
+EN: Isn't that right, Darling?
+
+[PAST_010_000]
+RU: Люди непостижимы.
+EN: Humans are incomprehensible.
+
+[PAST_010_010]
+RU: Без причины рождают, без причины молятся, без причины проклинают. Такова их вера.
+EN: They give birth without reason, pray without reason, and curse without reason. That is their faith.
+
+[PAST_010_020]
+RU: Надежда людей породила меня. Но надежда сгнивает, обращаясь в отчаяние.
+EN: Human hope gave birth to me. But hope rots into despair.
+
+[PAST_010_030]
+RU: Благословения стали проклятиями, а вера в меня — запретом.
+EN: Blessings became curses, and faith in me became taboo.
+
+[PAST_010_040]
+RU: ...Плодородие, любовь, жизнь. Сила поклонения и хвалы сгнила и испарилась.
+EN: Fertility, love, life. The power of worship and praise rotted away and evaporated.
+
+[PAST_010_050]
+RU: ...Опьянение, сны, смерть. Лишь сила земных желаний и соблазна осталась после перегонки.
+EN: Intoxication, dreams, death. Only the power of earthly desire and temptation was distilled.
+
+[PAST_010_060]
+RU: Свет, приносивший плоды протянутым рукам, низвергся во тьму, разлагающую эти самые руки.
+EN: The light that once brought fruit to outstretched hands fell into darkness that rotted those very hands.
+
+[PAST_010_070]
+RU: Радость и хвала, когда-то окружавшие меня, обернулись бесконечным безумием и презрением.
+EN: The joy and praise that once surrounded me turned into endless madness and scorn.
+
+[PAST_010_080]
+RU: ■■, даровавшая людям процветание благословением плодородия, исчезла. Осталась лишь демоническая сущность, развращающая их наслаждением опьянения.
+EN: The ■■ who helped humans prosper with the blessings of fertility was gone. Only a demonic nature remained, corrupting them with the pleasures of intoxication.
+
+[PAST_010_090]
+RU: Я больше не ■■. Всего лишь обычная демоница.
+EN: I am no longer ■■. I am nothing but a lowly demon.
+
+[PAST_020_000]
+RU: Люди прекрасны.
+EN: Humans are beautiful.
+
+[PAST_020_010]
+RU: Рождаются хрупкими, живут изо всех сил, любят всем сердцем. Таковы их души.
+EN: Born fragile, they live with all their might and love with all their hearts. That is the nature of their souls.
+
+[PAST_020_020]
+RU: Поклонение этих прекрасных душ породило меня. Пусть же их желания принесут плоды благодаря мне.
+EN: The worship of those beautiful souls gave birth to me. Then let me answer their wishes with abundance.
+
+[PAST_020_030]
+RU: На молитвы — благословения. На веру — чудеса.
+EN: Blessings for prayers. Miracles for faith.
+
+[PAST_020_040]
+RU: ...Плодородие, любовь, жизнь. Сила поклонения и хвалы наполняет меня.
+EN: Fertility, love, life. The power of worship and praise fills me.
+
+[PAST_020_050]
+RU: Протянутым рукам — свет. Всему, что они взращивают, — плоды.
+EN: Light for outstretched hands. Fruit for everything those hands nurture.
+
+[PAST_020_060]
+RU: Я богиня. Рождённая любить людей, взращивать их и даровать им процветание.
+EN: I am a goddess. Born to love, nurture, and bring prosperity to humans.
+
+
+================================================================================
+6. КОНЦОВКИ: ПОСЛЕДНИЕ СЛОВА ФАМ
+================================================================================
+[Таблица: DA_LocalizeTextData_EndingCall; записей: 11]
+Финальные реплики Фам из концовок. Названия концовок даны для контекста.
+
+[END_000_VOICE]
+RU: «Теперь мы вместе навеки, да?»
+EN: Now we're together forever, aren't we?
+
+[END_010_VOICE]
+RU: «Слишком опьянел от меня, да?»
+EN: You got a little too drunk on me, didn't you?
+
+[END_020_VOICE]
+RU: «Ад ждёт тебя.»
+EN: Hell is waiting for you.
+
+[END_030_VOICE]
+RU: «Ничего. Я перепишу всё своей любовью.»
+EN: Don't worry. I'll overwrite it with my love.
+
+[END_040_VOICE]
+RU: «Прости. Пол я как следует отмою.»
+EN: Sorry. I'll give the floor a good cleaning.
+
+[END_050_VOICE]
+RU: «Кончаться в одиночку запрещено!»
+EN: No finishing all by yourself!
+
+[END_060_VOICE]
+RU: «Давай умрём и всё забудем.»
+EN: Just die and forget all about it.
+
+[END_070_VOICE]
+RU: «Тебе нужен ад.»
+EN: What you need is Hell.
+
+[END_080_VOICE]
+RU: «Пока-пока.»
+EN: Bye-bye.
+
+[END_090_VOICE]
+RU: «Будем вместе всегда-а, всегда-а-а, ладно?»
+EN: Let's stay together forever and ever.
+
+[END_100_VOICE]
+RU: «Насладился адом сполна?»
+EN: Did you savor every bit of Hell?
+
+
+================================================================================
+7. МЕНЮ, ПАУЗА, НАСТРОЙКИ И ЭПИЛОГ
+================================================================================
+[Таблица: DA_LocalizeTextData_System; записей: 23]
+Реплики Фам в стартовом меню, при продолжении игры, в настройках, при выходе, в паузе и в эпилоге.
+
+[SYS_STARTUP_000]
+RU: Контракт заключён.
+EN: Pact sealed.
+
+[SYS_STARTUP_010]
+RU: Добро пожаловать в ад.
+EN: Welcome to Hell.
+
+[SYS_NEWGAME_000]
+RU: Оставь отчаяние всяк сюда входящий.
+EN: Abandon all despair, ye who enter here.
+
+[SYS_CONTINUE_000]
+RU: Я так до-олго ждала.
+EN: I've been waiting for so, so long.
+
+[SYS_CONTINUE_010]
+RU: У кого ты был всё это время?
+EN: Who have you been with all this time?
+
+[SYS_CONTINUE_020]
+RU: Ад со мной лучше реальности, правда?
+EN: Hell with me beats reality, doesn't it?
+
+[SYS_SETTINGS_000]
+RU: Настройки.
+EN: Settings.
+
+[SYS_SETTINGS_010]
+RU: Чувствуй себя как дома, ладно?
+EN: You can do whatever you want, okay?
+
+[SYS_SETTINGS_020]
+RU: На твой вкус.
+EN: Just the way you like it.
+
+[SYS_SETTINGS_030]
+RU: С чем хочешь поиграться?
+EN: So, what do you want to fiddle with?
+
+[SYS_EXIT_000]
+RU: ...Я тебе не подхожу...?
+EN: Am I not enough for you...?
+
+[SYS_EXIT_010]
+RU: ...Ты же ещё вернёшься к ночным забавам...?
+EN: You'll come out and play with me again some night, won't you...?
+
+[SYS_EXIT_020]
+RU: ...Буду ждать в аду... хорошо?
+EN: I'll be waiting for you in Hell...
+
+[SYS_POSE_000]
+RU: Что-что?
+EN: Hm? What is it?
+
+[SYS_POSE_010]
+RU: Что случилось?
+EN: What's wrong?
+
+[SYS_POSE_020]
+RU: Ладно. Я подожду.
+EN: Okay. I'll wait for you.
+
+[SYS_POSE_030]
+RU: Перерыв!
+EN: A little break, then.
+
+[SYS_POSE_040]
+RU: Задумался?
+EN: Lost in thought?
+
+[EPILOGUE_000_000]
+RU: Люди рождаются дважды. В первый раз — чтобы существовать, во второй — чтобы жить.
+EN: Humans are born twice. The first time is to exist, but the second time is to live.
+
+[EPILOGUE_000_010]
+RU: Реальность мучительна? Жить тяжело? Хи-хи. Тогда со вторым разом можно подождать, правда?
+EN: Is reality too painful? Is living just too hard? Hee hee. Then the second time can wait, right?
+
+[EPILOGUE_000_020]
+RU: Милый... Для начала — за нас!
+EN: Cheers, Darling!
+
+[EPILOGUE_010_000]
+RU: Милый. Я счастлива, что могу поднять с тобой тост.
+EN: Getting to say cheers with you makes me so happy, Darling.
+
+[EPILOGUE_010_010]
+RU: ...Спасибо, что ты есть.
+EN: Thank you for existing.
+
+
+================================================================================
+8. ДЕМО-ВЕРСИЯ
+================================================================================
+[Таблица: DA_LocalizeTextData_DEMO; записей: 1]
+Финальная реплика демо-версии.
+
+[DEMO_LAST_SERIF]
+RU: Люби меня... до последней капли.
+EN: Love me down to the last drop.
+
+
+================================================================================
+9. ДОПОЛНИТЕЛЬНО: ПРАВИЛА ФАМ (ОБЪЯВЛЯЕТ ФАМ; ИГРОВОЙ ТЕКСТ)
+================================================================================
+[Таблица: DA_LocalizeTextData_FamRule; 38 строк, объединённых в блоки «название + эффект»]
+Это названия и описания правил, которые Фам объявляет по ходу игры, а не устные реплики.
+
+--- Анонс правила: Кое-что интересное / Got Something Fun ---
+[SYS_01RUL_PV_00 + SYS_01RUL_PV_01]
+RU: В меню добавляется бутылка «Спиритум» (крепость 9).
+EN: Adds Spiritum (ABV Level 9) to the menu
+
+--- Правило 01: Дабл / Double ---
+[SYS_01RUL_01_00 + SYS_01RUL_01_01]
+RU: Получаемые и тратимые монеты, а также крепость напитков увеличиваются в 2 раза. Прогресс до активации Трюка Фамм также увеличивается в 2 раза.
+EN: Coins earned and spent are doubled. The ABV of every drink is doubled. Progress toward triggering Femme's Deception is also doubled.
+
+--- Правило 02: Трипл / Triple ---
+[SYS_01RUL_02_00 + SYS_01RUL_02_01]
+RU: Получаемые и тратимые монеты, а также крепость напитков увеличиваются в 3 раза. В следующий ход активируется Трюк Фамм.
+EN: Coins earned and spent are tripled. The ABV of every drink is tripled. Femme's Deception will trigger next turn.
+
+--- Правило 03: Запивка / Water Chaser ---
+[SYS_01RUL_03_00 + SYS_01RUL_03_01]
+RU: Среди бутылок появляется Вода. * Крепость по умолчанию -3
+EN: "Water" will be added to the bottle options. Its default ABV is -3.
+
+--- Правило 04: Хеллспиритус / Hellspirytus ---
+[SYS_01RUL_04_00 + SYS_01RUL_04_01]
+RU: Среди бутылок появляется Хеллспиритус. * Крепость по умолчанию 9
+EN: "Hellspirytus" will be added to the bottle options. Its default ABV is 9.
+
+--- Правило 05: Адская семёрка / Inferno Seven ---
+[SYS_01RUL_05_00 + SYS_01RUL_05_01]
+RU: Вероятность появления особых напитков увеличивается в 2 раза.
+EN: House Special drinks are twice as likely to show up.
+
+--- Правило 06: Астакила / Astaquila ---
+[SYS_01RUL_06_00 + SYS_01RUL_06_01]
+RU: Опьянение Фамм уменьшается наполовину, и среди бутылок появляется Астакила. * Крепость по умолчанию равна опьянению Фамм после уменьшения
+EN: Femme's intoxication is halved, and "Astaquila" will be added to the bottle options. Its default ABV equals Femme's (now halved) intoxication.
+
+--- Правило 07: Трюк хаоса / Chaos Trick ---
+[SYS_01RUL_07_00 + SYS_01RUL_07_01]
+RU: Все хмельные трюки в руке заменяются случайными. * Кроме «Печени демона» и «Тяжёлого опьянения».
+EN: Every Drunken Deception card in your hand turns into a random one. ("Demon's Liver" and "Bad Buzz" are excluded.)
+
+--- Правило 08: Внезапная смерть / Sudden Death ---
+[SYS_01RUL_08_00 + SYS_01RUL_08_01]
+RU: Среди бутылок остаются только напитки крепостью 5 и выше.
+EN: Bottle options will be limited to those with ABV 5 or higher.
+
+--- Правило 09: Туман в голове / Brain Fog ---
+[SYS_01RUL_09_00 + SYS_01RUL_09_01]
+RU: Требуемое опьянение для хмельных трюков увеличивается на 20.
+EN: The intoxication requirement for Drunken Deception cards increases by 20.
+
+--- Правило 11: Армагеддон / Armageddon ---
+[SYS_01RUL_11_00 + SYS_01RUL_11_01]
+RU: Среди бутылок остаются только Вода и Хеллспиритус. * Крепость по умолчанию -3 и 9
+EN: Bottle options will be limited to just "Water" and "Hellspirytus." Their default ABVs are -3 and 9.
+
+--- Правило 12: Ограничение / Limit ---
+[SYS_01RUL_12_00 + SYS_01RUL_12_01]
+RU: В этот ход можно использовать только один случайный тип карт хмельных трюков.
+EN: You will only be able to use one random type of Drunken Deception card this turn.
+
+--- Правило 13: Указ демона / Demon's Decree ---
+[SYS_01RUL_13_00 + SYS_01RUL_13_01]
+RU: Опьянение Фамм снижается на крепость выпитого напитка.
+EN: Femme's Intoxication decreases by the ABV number of the drink she consumes.
+
+--- Правило 14: Финальный приговор / Last Call ---
+[SYS_01RUL_14_00 + SYS_01RUL_14_01]
+RU: Фамм можно победить только оверкиллом (превышение Предел опьянения на +10). Если это не оверкилл, при превышении опьянение возвращается к Предел опьянения -6.
+EN: Femme can only be defeated by an Overkill (exceeding Max Intoxication by +10). If it's not an Overkill, exceeding Max Intoxication will instead reset her Intoxication to Max Intoxication -6.
+
+--- Правило 15: Похмелье / Hangover ---
+[SYS_01RUL_15_00 + SYS_01RUL_15_01]
+RU: Случайная карта в руке превращается в «Тяжёлое опьянение». * «Тяжёлое опьянение» увеличивает прирост опьянения.
+EN: A random card in your hand will turn into a "Bad Buzz." "Bad Buzz" increases intoxication gain.
+
+--- Правило 16: Слепая тасовка / Blind Shuffle ---
+[SYS_01RUL_16_00 + SYS_01RUL_16_01]
+RU: Доступные хмельные трюки перемешиваются и кладутся рубашкой вверх.
+EN: Your usable Drunken Deception cards are turned face down and shuffled.
+
+--- Правило 17: Благословение Фамм / Femme's Blessing ---
+[SYS_01RUL_17_00 + SYS_01RUL_17_01]
+RU: Если вы не выпьете напиток крепче, чем у Фамм, ваш Предел опьянения снижается на 10.
+EN: Unless you drink alcohol stronger than Femme's, your Max Intoxication decreases by 10.
+
+--- Правило 18: Запрет / Prohibition ---
+[SYS_01RUL_18_00 + SYS_01RUL_18_01]
+RU: Только в этот ход случайные карты в руке запрещено использовать.
+EN: For this turn only, random cards in your hand will be unusable.
+
+--- Правило 19: Налог на трюки / Trick Tax ---
+[SYS_01RUL_19_00 + SYS_01RUL_19_01]
+RU: Для использования хмельных трюков нужны монеты.
+EN: Drunken Deception cards will require coins to use.
+
+
+================================================================================
+10. ДОПОЛНИТЕЛЬНО: ДОСТИЖЕНИЯ, НАПИСАННЫЕ ГОЛОСОМ ФАМ
+================================================================================
+[Таблица: DA_LocalizeTextData_Trophy; только подписи достижений, без названий и без описаний ключей]
+
+--- Достижение «Первый тост» / First Toast ---
+[TROPHY_01_TEXT]
+RU: Твой первый раз достался мне, милый
+EN: I took your first time, Darling.
+
+--- Достижение «Рвотный» / Pukey ---
+[TROPHY_02_TEXT]
+RU: Бу-э-э-э-э...
+EN: Bleeeurgh...
+
+--- Достижение «Хмельной трюк» / Drunken Deception ---
+[TROPHY_03_TEXT]
+RU: Любое извращение тебе прощу
+EN: I'll allow any kind of play.
+
+--- Достижение «Вода» / Water ---
+[TROPHY_04_TEXT]
+RU: Тут ничего не написано...! Милый, это пустышка!
+EN: There's nothing written on it! Darling, this one's a dud!
+
+--- Достижение «ПОГИБЕЛЬ» / PERDITION ---
+[TROPHY_05_TEXT]
+RU: Теперь мы вместе навеки, да?
+EN: Now we're together forever, aren't we?
+
+--- Достижение «ПОХОТЬ» / LUSSURIA ---
+[TROPHY_06_TEXT]
+RU: Слишком опьянел от меня, да?
+EN: You got a little too drunk on me, didn't you?
+
+--- Достижение «УЗРЕТЬ СВЕТИЛА» / RIVEDER LE STELLE ---
+[TROPHY_07_TEXT]
+RU: Ад ждёт тебя.
+EN: Hell is waiting for you.
+
+--- Достижение «Я внутри» / I'm In ---
+[TROPHY_08_TEXT]
+RU: Я как следует продезинфицирую тебя своей любовью
+EN: I'll disinfect you nice and thoroughly with my love.
+
+--- Достижение «ЛЮБВИ БОЛЬШЕ НЕТ» / DARLING DIED ---
+[TROPHY_09_TEXT]
+RU: ...Я-я тебя перепоила... наверное...?
+EN: ...D-did I make you drink too much...?
+
+--- Достижение «САМООСКВЕРНЕНИЕ» / SELF-POLLUTION ---
+[TROPHY_10_TEXT]
+RU: Уходить в одиночку — как-то не круто, знаешь?
+EN: Going off all by yourself is kinda lame, you know?
+
+--- Достижение «ЯЩИК ПАНДОРЫ» / PANDORA'S BOX ---
+[TROPHY_11_TEXT]
+RU: Давай умрём и всё забудем.
+EN: Just die and forget all about it.
+
+--- Достижение «УЗРИ: АД ВНУТРИ ТЕБЯ» / BEHOLD, HELL IS WITHIN YOU ---
+[TROPHY_12_TEXT]
+RU: Тебе нужен ад.
+EN: What you need is Hell.
+
+--- Достижение «ВОЗВРАЩЕНИЕ БОГИНИ» / GODDESS REGAINED ---
+[TROPHY_13_TEXT]
+RU: Пока-пока.
+EN: Bye-bye.
+
+--- Достижение «ПОТЕРЯННЫЙ РАЙ» / PARADISE LOST ---
+[TROPHY_14_TEXT]
+RU: Будем вместе всегда-а, всегда-а-а, ладно?
+EN: Let's stay together forever and ever.
+
+--- Достижение «Люцифабсент» / Lucifabsinthe ---
+[TROPHY_15_TEXT]
+RU: Рай или ад — всё в твоей власти, милый
+EN: Heaven or Hell, it's all up to you, Darling.
+
+--- Достижение «Мамонтро» / Mammotreau ---
+[TROPHY_16_TEXT]
+RU: Тебе ведь уже хочется чего-то поострее?
+EN: You're starting to want something more thrilling, aren't you?
+
+--- Достижение «Асморетто» / Asmoretto ---
+[TROPHY_17_TEXT]
+RU: Любовь прощает все грехи, знаешь
+EN: Love forgives every sin, you know.
+
+--- Достижение «Левиавит» / Leviavit ---
+[TROPHY_18_TEXT]
+RU: Излей всё, и станет легче, ладно?
+EN: Spit it all out and feel better, okay?
+
+--- Достижение «Вельзебурбон» / Beelzebourbon ---
+[TROPHY_19_TEXT]
+RU: Твоё тело больше не может довольствоваться обычным, да?
+EN: Now your body just can't settle for normal anymore, huh?
+
+--- Достижение «Сатаводка» / Satavodka ---
+[TROPHY_20_TEXT]
+RU: Милый, можешь выместить на мне всё своё раздражение
+EN: Darling, you can take all your frustration out on me.
+
+--- Достижение «Бельфемёд» / Belphemead ---
+[TROPHY_21_TEXT]
+RU: Можешь доверить мне всё-всё, ладно?
+EN: You can leave aaall of it to me, okay?
+
+--- Достижение «Хеллспиритус» / Hellspirytus ---
+[TROPHY_22_TEXT]
+RU: Хи-хи... Ведь я хочу поскорее отправить тебя на небеса
+EN: Hehe... I just can't wait to finish you off.
+
+--- Достижение «Астакила» / Astaquila ---
+[TROPHY_23_TEXT]
+RU: Ты меня напоил, так что изволь взять на себя ответственность
+EN: You got me drunk, so you'd better take responsibility.
+
+--- Достижение «Помолвочная рюмка» / Engagement Shot ---
+[TROPHY_24_TEXT]
+RU: Клянусь вечно поднимать бокалы вместе с моим милым
+EN: I vow to share a toast with my Darling for all eternity.
+
+--- Достижение «Тяжёлое опьянение» / Bad Buzz ---
+[TROPHY_25_TEXT]
+RU: Тяжело? Больно? Умер бы — и стало бы легче
+EN: Is it hard? Does it hurt? You could just die and be at peace.
+
+--- Достижение «Рвотный поцелуй» / Pukey Kiss ---
+[TROPHY_26_TEXT]
+RU: По... постой... поцелуй...!?
+EN: W-Wait... a kiss...?!
+
+--- Достижение «Ночь вдвоём» / One-Night Stand ---
+[TROPHY_27_TEXT]
+RU: Хорошие сны видел?
+EN: Did you have sweet dreams?
+
+--- Достижение «99» / 99 ---
+[TROPHY_28_TEXT]
+RU: ...Это... это ведь уже точно перебор...?
+EN: This one... Isn't it seriously off-limits...?
+
+--- Достижение «КОЦИТ» / COCYTUS ---
+[TROPHY_33_TEXT]
+RU: Излей всё
+EN: Puke it all out.
+
+--- Достижение «ДЕЛИРИЙ» / DELIRIUM ---
+[TROPHY_34_TEXT]
+RU: Ну что ж, настоящий ад начинается только теперь, знаешь?
+EN: This is where the real Hell begins, you know?
+
+--- Достижение «Без гроша» / Flat Broke ---
+[TROPHY_35_TEXT]
+RU: Грустно, но... даже в аду всё решают монеты
+EN: It's sad, but... even in Hell, money talks.
+
+
+================================================================================
+11. ДОПОЛНИТЕЛЬНО: ЗАПИСКА ФАМ СУЛЬ
+================================================================================
+[Таблица: DA_LocalizeTextData_Item; SYS_MEMO_130_TEXT]
+
+RU: Доброе утро, милый. Хороший сон тебе приснился, да?
+EN: Good morning, Darling. You had sweet dreams, didn't you?
+
