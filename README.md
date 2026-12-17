@@ -31,4 +31,4 @@
 `ja`, `en`, `zh-hans`, `zh-hant`, `ko`, `fr`, `de`, `pl`, `ru`,
 `pt-br`, `es`, `es-419`, `it`, `tr`, `th`.
 
-`**Текст игры, персонажи и локализации — © Alliance Arts Inc.**`
+**`Текст игры, персонажи и локализации — © Alliance Arts Inc.`**
